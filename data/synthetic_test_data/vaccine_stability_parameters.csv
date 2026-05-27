@@ -1,0 +1,5 @@
+product_id,vaccine_name,target_species,storage_min_c,storage_max_c,reference_temperature_c,activation_energy_j_mol,reference_degradation_rate_per_hour,freeze_sensitive,heat_sensitive,administration_success_probability,timely_arrival_threshold_hours
+RVF,Rift Valley Fever,Cattle,2,8,5,65000,0.00035,Yes,Yes,0.92,12
+FMD,Foot and Mouth Disease,Cattle,2,8,5,72000,0.00042,Yes,Yes,0.90,10
+NDV,Newcastle Disease,Poultry,2,8,5,58000,0.00050,Yes,Yes,0.88,8
+SE,Swine Erysipelas,Pigs,2,8,5,61000,0.00038,Yes,Yes,0.91,10

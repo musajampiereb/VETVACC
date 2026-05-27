@@ -1,0 +1,40 @@
+{
+  "engine": "VetVacc CCH optimal placement MILP",
+  "implementation": "exact binary enumeration for pilot dataset; Pyomo formulation included for national scale",
+  "candidate_sites": 10,
+  "selected_sites": 6,
+  "open_indices": [
+    0,
+    2,
+    3,
+    4,
+    8,
+    9
+  ],
+  "objective_value": 189001.64,
+  "total_cost_usd": 91190.0,
+  "covered_farms": 859.0,
+  "covered_farm_share": 0.731,
+  "districts_covered": 6,
+  "config": {
+    "budget_usd": 95000,
+    "max_hubs": 6,
+    "coverage_radius_km": 22,
+    "min_covered_farm_share": 0.55,
+    "min_districts_covered": 4,
+    "hub_capacity_effective_doses": 75000,
+    "fixed_hub_cost_usd": 12000,
+    "variable_capacity_cost_usd_per_farm": 95,
+    "travel_cost_usd_per_km_per_farm": 0.25,
+    "uncovered_penalty_per_farm": 165,
+    "equity_weight": 1.35,
+    "potency_weight": 0.45,
+    "cost_weight": 1.0
+  },
+  "outputs": [
+    "optimal_cch_sites.csv",
+    "optimal_cch_cluster_assignments.csv",
+    "cch_heuristic_vs_milp_comparison.csv",
+    "cch_assignment_benefit_matrix.csv"
+  ]
+}

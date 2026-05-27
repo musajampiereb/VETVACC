@@ -1,0 +1,7 @@
+cch_site_id,cluster_id,district,lat,lon,farms_in_cluster,dominant_species,remoteness,road_quality,priority_score,recommended_intervention,uav_possible,best_zipline_station,selected_by_milp,estimated_opening_cost_usd
+CCH-001,CL016,Nyagatare,-1.38392853263867,30.170142135321814,32,Cattle,accessible_rural,poor,76.83,combined_CCH_UAV,True,Zipline Kayonza Station,1,15040
+CCH-003,CL027,Musanze,-1.5260637512808677,29.552468511017725,34,Poultry,remote,moderate,71.93,CCH,False,Zipline Muhanga Station,1,15230
+CCH-004,CL033,Huye,-2.572347599142402,29.861042429570933,44,Cattle,accessible_rural,poor,71.01,CCH,False,Zipline Muhanga Station,1,16180
+CCH-005,CL036,Huye,-2.599359569118703,29.697618772875725,22,Cattle,remote,poor,55.9,CCH,False,Zipline Muhanga Station,1,14090
+CCH-AUTO-001,CL007,Rwamagana,-1.9313860448276443,30.497400599337972,34,Pigs,remote,good,58.82,baseline,,,1,15230
+CCH-AUTO-002,CL023,Bugesera,-2.0714309282840415,30.330415564692373,36,Poultry,peri_urban,moderate,56.38,baseline,,,1,15420

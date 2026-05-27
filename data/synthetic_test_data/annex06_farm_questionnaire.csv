@@ -1,0 +1,176 @@
+study_id,farm_id,district_id,years_livestock,animals_kept,vaccine_source,vaccination_frequency,failed_to_vaccinate,main_barrier_1,storage_before_use,informed_temp_requirements,checks_arrival_cold,compromised_vaccines,logistics_delay,wastage_experienced,would_use_cch,would_use_drone
+S_F_RWAM_001,F_RWAM_001,RWAM,9,Cattle;Poultry,Public campaign,Occasionally,No,Cost,No,No,No,Frozen,No,Yes,Yes,Not sure
+S_F_RWAM_002,F_RWAM_002,RWAM,18,Cattle;Poultry,Public campaign,Regular schedule,No,Unreliable power,No,Yes,No,None,Yes,No,Yes,Not sure
+S_F_RWAM_003,F_RWAM_003,RWAM,10,Cattle,Private veterinarian,Regular schedule,Yes,Limited veterinary personnel,Yes,Yes,No,Warm,Yes,Yes,Not sure,No
+S_F_RWAM_004,F_RWAM_004,RWAM,19,Cattle,Private veterinarian,Regular schedule,Yes,Unreliable power,Yes,Yes,Yes,Warm,No,Yes,Not sure,Yes
+S_F_RWAM_005,F_RWAM_005,RWAM,24,Cattle;Poultry,Agro-vet shop,Regular schedule,Yes,Cost,Yes,No,Yes,None,Yes,No,No,Yes
+S_F_RWAM_006,F_RWAM_006,RWAM,10,Cattle,Cooperative,Rarely,Yes,Cost,No,Yes,Yes,Suspected damaged,Yes,No,Yes,Yes
+S_F_RWAM_007,F_RWAM_007,RWAM,22,Cattle;Poultry,Agro-vet shop,Occasionally,No,Poor roads,Yes,No,No,Expired,Yes,Yes,No,Not sure
+S_F_RWAM_008,F_RWAM_008,RWAM,30,Cattle;Poultry,Public campaign,Occasionally,No,Distance,Yes,Yes,No,Expired,Yes,No,Yes,Not sure
+S_F_RWAM_009,F_RWAM_009,RWAM,5,Cattle;Poultry,Public campaign,Only during outbreaks,Yes,Poor roads,Yes,Yes,No,Expired,Yes,No,Yes,Not sure
+S_F_RWAM_010,F_RWAM_010,RWAM,4,Cattle;Pigs;Poultry,Cooperative,Regular schedule,No,Cost,Yes,No,No,Expired,Yes,Yes,Yes,Not sure
+S_F_RWAM_011,F_RWAM_011,RWAM,17,Cattle;Pigs;Poultry,Public campaign,Rarely,Yes,Stock-out,Yes,No,Yes,Suspected damaged,Yes,No,No,Yes
+S_F_RWAM_012,F_RWAM_012,RWAM,13,Cattle;Pigs,Public campaign,Only during outbreaks,No,Cost,No,No,No,None,No,Yes,Not sure,No
+S_F_RWAM_013,F_RWAM_013,RWAM,23,Poultry,Cooperative,Rarely,No,Cost,Yes,Yes,Yes,None,Yes,Yes,Not sure,Not sure
+S_F_RWAM_014,F_RWAM_014,RWAM,27,Cattle;Pigs;Poultry,Agro-vet shop,Rarely,Yes,Stock-out,No,Yes,No,Frozen,No,No,No,Not sure
+S_F_RWAM_015,F_RWAM_015,RWAM,27,Cattle;Poultry,Cooperative,Occasionally,No,Cost,No,No,No,Warm,No,No,Not sure,Not sure
+S_F_RWAM_016,F_RWAM_016,RWAM,9,Cattle;Pigs;Poultry,Cooperative,Only during outbreaks,Yes,Poor roads,Yes,Yes,No,Frozen,Yes,Yes,Yes,Yes
+S_F_RWAM_017,F_RWAM_017,RWAM,13,Cattle;Pigs;Poultry,Private veterinarian,Regular schedule,Yes,Distance,No,Yes,Yes,Expired,No,No,Yes,Not sure
+S_F_RWAM_018,F_RWAM_018,RWAM,9,Cattle;Pigs;Poultry,Agro-vet shop,Occasionally,Yes,Stock-out,No,Yes,No,Suspected damaged,No,No,Yes,No
+S_F_RWAM_019,F_RWAM_019,RWAM,23,Cattle;Poultry,Private veterinarian,Only during outbreaks,No,Poor roads,No,No,No,Expired,No,No,No,No
+S_F_RWAM_020,F_RWAM_020,RWAM,5,Cattle;Pigs;Poultry,Agro-vet shop,Regular schedule,Yes,Limited veterinary personnel,No,Yes,No,Warm,Yes,No,No,No
+S_F_RWAM_021,F_RWAM_021,RWAM,17,Cattle;Pigs;Poultry,Cooperative,Rarely,No,Stock-out,No,No,Yes,Suspected damaged,Yes,Yes,Not sure,Yes
+S_F_RWAM_022,F_RWAM_022,RWAM,30,Cattle;Poultry,Private veterinarian,Rarely,Yes,Limited veterinary personnel,Yes,Yes,No,Frozen,Yes,Yes,Yes,No
+S_F_RWAM_023,F_RWAM_023,RWAM,25,Cattle;Pigs;Poultry,Agro-vet shop,Regular schedule,Yes,Poor roads,No,No,Yes,Suspected damaged,No,No,Yes,No
+S_F_RWAM_024,F_RWAM_024,RWAM,22,Cattle;Pigs;Poultry,Cooperative,Rarely,Yes,Cost,No,No,No,Warm,Yes,No,Not sure,Yes
+S_F_RWAM_025,F_RWAM_025,RWAM,14,Cattle;Pigs;Poultry,Cooperative,Rarely,Yes,Poor roads,Yes,No,Yes,Suspected damaged,Yes,Yes,No,No
+S_F_RWAM_026,F_RWAM_026,RWAM,28,Poultry,Cooperative,Regular schedule,No,Unreliable power,No,No,No,Frozen,No,Yes,Yes,Not sure
+S_F_RWAM_027,F_RWAM_027,RWAM,23,Cattle;Pigs,Cooperative,Regular schedule,Yes,Cost,No,Yes,Yes,None,Yes,Yes,No,Yes
+S_F_RWAM_028,F_RWAM_028,RWAM,5,Cattle;Pigs;Poultry,Private veterinarian,Rarely,No,Poor roads,No,Yes,No,Expired,Yes,Yes,No,No
+S_F_RWAM_029,F_RWAM_029,RWAM,24,Cattle;Poultry,Public campaign,Rarely,No,Cost,No,Yes,Yes,Suspected damaged,No,Yes,Not sure,Yes
+S_F_RWAM_030,F_RWAM_030,RWAM,26,Cattle;Pigs;Poultry,Agro-vet shop,Only during outbreaks,Yes,Poor roads,Yes,Yes,Yes,None,No,Yes,No,Yes
+S_F_RWAM_031,F_RWAM_031,RWAM,14,Cattle,Public campaign,Occasionally,Yes,Distance,No,No,Yes,Warm,Yes,Yes,No,No
+S_F_RWAM_032,F_RWAM_032,RWAM,12,Cattle,Public campaign,Rarely,No,Cost,Yes,No,Yes,Frozen,Yes,Yes,No,Yes
+S_F_RWAM_033,F_RWAM_033,RWAM,11,Cattle;Poultry,Public campaign,Occasionally,No,Distance,Yes,No,Yes,Warm,No,No,No,Not sure
+S_F_RWAM_034,F_RWAM_034,RWAM,11,Cattle;Pigs;Poultry,Private veterinarian,Regular schedule,Yes,Stock-out,No,No,No,None,No,Yes,Not sure,Yes
+S_F_RWAM_035,F_RWAM_035,RWAM,26,Pigs,Private veterinarian,Regular schedule,No,Unreliable power,Yes,No,No,None,Yes,No,Not sure,No
+S_F_NYAG_001,F_NYAG_001,NYAG,30,Cattle;Pigs;Poultry,Agro-vet shop,Regular schedule,Yes,Stock-out,No,No,No,Warm,Yes,Yes,Not sure,Not sure
+S_F_NYAG_002,F_NYAG_002,NYAG,14,Cattle;Poultry,Cooperative,Rarely,No,Stock-out,Yes,Yes,No,None,Yes,No,Not sure,Not sure
+S_F_NYAG_003,F_NYAG_003,NYAG,8,Cattle;Pigs;Poultry,Agro-vet shop,Regular schedule,No,Unreliable power,Yes,No,Yes,None,Yes,No,Not sure,No
+S_F_NYAG_004,F_NYAG_004,NYAG,3,Cattle;Pigs;Poultry,Public campaign,Occasionally,No,Stock-out,Yes,Yes,Yes,Frozen,No,Yes,Yes,Not sure
+S_F_NYAG_005,F_NYAG_005,NYAG,12,Cattle;Poultry,Public campaign,Only during outbreaks,No,Poor roads,Yes,Yes,No,Expired,Yes,Yes,Not sure,Not sure
+S_F_NYAG_006,F_NYAG_006,NYAG,2,Cattle;Poultry,Private veterinarian,Rarely,No,Limited veterinary personnel,Yes,No,No,Expired,No,No,No,Not sure
+S_F_NYAG_007,F_NYAG_007,NYAG,3,Cattle;Pigs;Poultry,Agro-vet shop,Rarely,No,Cost,Yes,No,No,Warm,No,No,Yes,Yes
+S_F_NYAG_008,F_NYAG_008,NYAG,2,Cattle;Pigs;Poultry,Cooperative,Only during outbreaks,Yes,Poor roads,No,No,Yes,Suspected damaged,Yes,No,No,Yes
+S_F_NYAG_009,F_NYAG_009,NYAG,25,Cattle;Poultry,Private veterinarian,Only during outbreaks,No,Limited veterinary personnel,Yes,No,Yes,Frozen,No,No,Yes,No
+S_F_NYAG_010,F_NYAG_010,NYAG,7,Cattle;Pigs;Poultry,Private veterinarian,Rarely,Yes,Stock-out,Yes,No,Yes,Warm,Yes,No,Not sure,Not sure
+S_F_NYAG_011,F_NYAG_011,NYAG,17,Cattle;Poultry,Public campaign,Rarely,No,Distance,No,No,No,Warm,No,Yes,No,Yes
+S_F_NYAG_012,F_NYAG_012,NYAG,17,Cattle;Pigs,Cooperative,Rarely,No,Distance,Yes,No,No,Warm,No,No,Yes,No
+S_F_NYAG_013,F_NYAG_013,NYAG,11,Cattle;Pigs;Poultry,Agro-vet shop,Only during outbreaks,No,Limited veterinary personnel,No,Yes,No,Expired,No,Yes,Not sure,No
+S_F_NYAG_014,F_NYAG_014,NYAG,2,Cattle;Poultry,Private veterinarian,Rarely,No,Stock-out,No,Yes,Yes,Suspected damaged,No,No,No,Not sure
+S_F_NYAG_015,F_NYAG_015,NYAG,3,Cattle;Pigs;Poultry,Agro-vet shop,Only during outbreaks,Yes,Limited veterinary personnel,No,No,Yes,Frozen,No,Yes,Yes,Yes
+S_F_NYAG_016,F_NYAG_016,NYAG,22,Cattle;Poultry,Agro-vet shop,Occasionally,Yes,Cost,No,Yes,Yes,Suspected damaged,Yes,No,Yes,Yes
+S_F_NYAG_017,F_NYAG_017,NYAG,27,Cattle;Poultry,Public campaign,Regular schedule,Yes,Distance,No,Yes,No,Suspected damaged,Yes,No,Not sure,Not sure
+S_F_NYAG_018,F_NYAG_018,NYAG,15,Cattle,Public campaign,Only during outbreaks,No,Cost,Yes,Yes,Yes,Expired,No,No,Yes,Yes
+S_F_NYAG_019,F_NYAG_019,NYAG,21,Cattle;Pigs,Cooperative,Only during outbreaks,Yes,Distance,No,Yes,No,Expired,No,No,Yes,No
+S_F_NYAG_020,F_NYAG_020,NYAG,2,Cattle,Public campaign,Occasionally,No,Poor roads,No,Yes,Yes,Expired,No,Yes,No,Not sure
+S_F_NYAG_021,F_NYAG_021,NYAG,9,Cattle;Pigs,Private veterinarian,Regular schedule,No,Cost,No,Yes,Yes,Warm,Yes,Yes,Yes,No
+S_F_NYAG_022,F_NYAG_022,NYAG,22,Cattle;Pigs;Poultry,Agro-vet shop,Rarely,Yes,Cost,No,No,Yes,Expired,No,Yes,Not sure,Not sure
+S_F_NYAG_023,F_NYAG_023,NYAG,16,Cattle;Pigs;Poultry,Private veterinarian,Occasionally,No,Limited veterinary personnel,No,Yes,Yes,Suspected damaged,Yes,Yes,Yes,Not sure
+S_F_NYAG_024,F_NYAG_024,NYAG,21,Cattle;Pigs,Private veterinarian,Regular schedule,Yes,Poor roads,Yes,Yes,No,None,Yes,No,Yes,Yes
+S_F_NYAG_025,F_NYAG_025,NYAG,26,Cattle;Pigs;Poultry,Agro-vet shop,Occasionally,Yes,Limited veterinary personnel,No,No,No,Warm,No,Yes,Yes,Yes
+S_F_NYAG_026,F_NYAG_026,NYAG,10,Cattle;Pigs;Poultry,Public campaign,Only during outbreaks,No,Limited veterinary personnel,Yes,Yes,Yes,None,Yes,No,Not sure,Not sure
+S_F_NYAG_027,F_NYAG_027,NYAG,18,Cattle;Poultry,Private veterinarian,Occasionally,No,Limited veterinary personnel,No,Yes,Yes,Suspected damaged,No,Yes,Not sure,No
+S_F_NYAG_028,F_NYAG_028,NYAG,16,Cattle;Pigs,Public campaign,Only during outbreaks,No,Cost,Yes,No,No,None,No,No,No,Yes
+S_F_BUGE_001,F_BUGE_001,BUGE,7,Cattle;Poultry,Public campaign,Regular schedule,No,Limited veterinary personnel,Yes,Yes,Yes,Warm,Yes,Yes,No,Not sure
+S_F_BUGE_002,F_BUGE_002,BUGE,2,Cattle;Pigs;Poultry,Private veterinarian,Rarely,No,Distance,No,No,No,None,No,Yes,No,No
+S_F_BUGE_003,F_BUGE_003,BUGE,3,Cattle;Pigs;Poultry,Private veterinarian,Regular schedule,No,Poor roads,Yes,Yes,Yes,Suspected damaged,Yes,No,Yes,No
+S_F_BUGE_004,F_BUGE_004,BUGE,4,Cattle;Poultry,Cooperative,Only during outbreaks,Yes,Stock-out,No,No,Yes,Suspected damaged,Yes,Yes,Yes,No
+S_F_BUGE_005,F_BUGE_005,BUGE,6,Cattle;Poultry,Private veterinarian,Rarely,Yes,Limited veterinary personnel,Yes,Yes,Yes,Warm,Yes,No,Yes,Not sure
+S_F_BUGE_006,F_BUGE_006,BUGE,14,Cattle;Pigs;Poultry,Private veterinarian,Regular schedule,Yes,Limited veterinary personnel,Yes,Yes,Yes,Suspected damaged,No,No,No,No
+S_F_BUGE_007,F_BUGE_007,BUGE,28,Cattle;Pigs;Poultry,Public campaign,Regular schedule,Yes,Cost,No,No,Yes,Warm,No,Yes,Yes,No
+S_F_BUGE_008,F_BUGE_008,BUGE,20,Cattle;Poultry,Cooperative,Only during outbreaks,Yes,Unreliable power,No,No,No,Frozen,No,No,No,Yes
+S_F_BUGE_009,F_BUGE_009,BUGE,9,Cattle;Pigs;Poultry,Public campaign,Occasionally,Yes,Cost,No,No,No,Warm,Yes,Yes,No,Not sure
+S_F_BUGE_010,F_BUGE_010,BUGE,16,Cattle,Public campaign,Only during outbreaks,No,Cost,No,Yes,No,Warm,Yes,No,Yes,No
+S_F_BUGE_011,F_BUGE_011,BUGE,19,Cattle;Poultry,Private veterinarian,Only during outbreaks,No,Stock-out,No,No,Yes,Suspected damaged,Yes,Yes,Not sure,Not sure
+S_F_BUGE_012,F_BUGE_012,BUGE,17,Cattle;Poultry,Cooperative,Regular schedule,No,Unreliable power,Yes,Yes,Yes,Expired,Yes,Yes,Not sure,Not sure
+S_F_BUGE_013,F_BUGE_013,BUGE,27,Cattle;Poultry,Private veterinarian,Only during outbreaks,No,Stock-out,No,Yes,No,Expired,No,Yes,No,Not sure
+S_F_BUGE_014,F_BUGE_014,BUGE,1,Cattle;Pigs;Poultry,Private veterinarian,Rarely,No,Poor roads,Yes,Yes,Yes,Expired,Yes,Yes,Not sure,Yes
+S_F_BUGE_015,F_BUGE_015,BUGE,20,Cattle;Poultry,Public campaign,Occasionally,No,Distance,Yes,No,Yes,Frozen,No,Yes,Not sure,No
+S_F_BUGE_016,F_BUGE_016,BUGE,18,Cattle;Pigs,Cooperative,Rarely,No,Poor roads,No,No,Yes,Warm,Yes,Yes,No,Yes
+S_F_BUGE_017,F_BUGE_017,BUGE,4,Cattle;Pigs,Private veterinarian,Only during outbreaks,Yes,Poor roads,No,No,Yes,None,Yes,Yes,Yes,Not sure
+S_F_BUGE_018,F_BUGE_018,BUGE,5,Cattle;Pigs;Poultry,Cooperative,Regular schedule,No,Unreliable power,Yes,Yes,Yes,Frozen,No,Yes,Not sure,No
+S_F_BUGE_019,F_BUGE_019,BUGE,24,Poultry,Cooperative,Only during outbreaks,Yes,Limited veterinary personnel,No,Yes,No,Frozen,No,No,No,No
+S_F_BUGE_020,F_BUGE_020,BUGE,10,Cattle;Poultry,Private veterinarian,Only during outbreaks,Yes,Unreliable power,No,No,Yes,Expired,Yes,Yes,No,Not sure
+S_F_BUGE_021,F_BUGE_021,BUGE,24,Cattle;Poultry,Public campaign,Regular schedule,No,Stock-out,No,Yes,No,Frozen,Yes,Yes,Not sure,Not sure
+S_F_BUGE_022,F_BUGE_022,BUGE,18,Cattle;Pigs;Poultry,Agro-vet shop,Regular schedule,No,Cost,Yes,No,No,Warm,Yes,No,No,Yes
+S_F_BUGE_023,F_BUGE_023,BUGE,2,Poultry,Public campaign,Rarely,No,Unreliable power,No,No,No,Warm,Yes,No,Yes,No
+S_F_BUGE_024,F_BUGE_024,BUGE,22,Cattle;Pigs;Poultry,Private veterinarian,Regular schedule,Yes,Unreliable power,Yes,Yes,Yes,None,No,No,Yes,No
+S_F_BUGE_025,F_BUGE_025,BUGE,25,Cattle;Pigs;Poultry,Public campaign,Regular schedule,Yes,Unreliable power,Yes,Yes,Yes,Frozen,Yes,No,No,No
+S_F_BUGE_026,F_BUGE_026,BUGE,28,Cattle;Poultry,Agro-vet shop,Only during outbreaks,No,Distance,No,Yes,No,Frozen,No,No,Not sure,Not sure
+S_F_BUGE_027,F_BUGE_027,BUGE,4,Cattle;Poultry,Private veterinarian,Occasionally,No,Poor roads,Yes,Yes,No,Warm,Yes,Yes,Not sure,No
+S_F_BUGE_028,F_BUGE_028,BUGE,8,Cattle;Pigs;Poultry,Public campaign,Occasionally,Yes,Limited veterinary personnel,Yes,Yes,Yes,Frozen,No,No,No,No
+S_F_MUSA_001,F_MUSA_001,MUSA,17,Cattle;Pigs;Poultry,Public campaign,Only during outbreaks,No,Cost,Yes,No,No,Suspected damaged,Yes,Yes,No,Yes
+S_F_MUSA_002,F_MUSA_002,MUSA,26,Cattle;Poultry,Agro-vet shop,Regular schedule,Yes,Poor roads,Yes,Yes,No,None,No,Yes,No,Not sure
+S_F_MUSA_003,F_MUSA_003,MUSA,21,Cattle;Pigs;Poultry,Public campaign,Rarely,No,Poor roads,No,No,No,None,No,Yes,Yes,No
+S_F_MUSA_004,F_MUSA_004,MUSA,6,Cattle;Poultry,Private veterinarian,Occasionally,No,Unreliable power,No,Yes,No,Suspected damaged,Yes,Yes,No,Not sure
+S_F_MUSA_005,F_MUSA_005,MUSA,17,Cattle;Pigs;Poultry,Agro-vet shop,Regular schedule,No,Unreliable power,No,Yes,No,Expired,No,Yes,Yes,Not sure
+S_F_MUSA_006,F_MUSA_006,MUSA,2,Cattle;Poultry,Private veterinarian,Only during outbreaks,Yes,Unreliable power,Yes,No,Yes,Expired,Yes,Yes,No,No
+S_F_MUSA_007,F_MUSA_007,MUSA,13,Poultry,Agro-vet shop,Rarely,Yes,Poor roads,Yes,Yes,No,Warm,Yes,No,Yes,No
+S_F_MUSA_008,F_MUSA_008,MUSA,30,Cattle;Poultry,Agro-vet shop,Only during outbreaks,No,Cost,Yes,Yes,No,Suspected damaged,No,Yes,Yes,No
+S_F_MUSA_009,F_MUSA_009,MUSA,13,Cattle,Private veterinarian,Only during outbreaks,No,Stock-out,Yes,No,Yes,Expired,No,No,No,Yes
+S_F_MUSA_010,F_MUSA_010,MUSA,13,Cattle;Poultry,Public campaign,Occasionally,Yes,Poor roads,Yes,Yes,Yes,Frozen,Yes,Yes,No,Yes
+S_F_MUSA_011,F_MUSA_011,MUSA,14,Poultry,Public campaign,Rarely,Yes,Cost,Yes,Yes,Yes,Expired,No,No,No,No
+S_F_MUSA_012,F_MUSA_012,MUSA,23,Cattle;Pigs;Poultry,Public campaign,Occasionally,Yes,Stock-out,No,No,No,None,Yes,Yes,No,Yes
+S_F_MUSA_013,F_MUSA_013,MUSA,30,Cattle;Pigs,Agro-vet shop,Occasionally,No,Stock-out,No,No,Yes,Warm,Yes,No,No,Not sure
+S_F_MUSA_014,F_MUSA_014,MUSA,25,Cattle;Pigs;Poultry,Public campaign,Rarely,Yes,Unreliable power,Yes,Yes,Yes,Expired,No,No,No,No
+S_F_MUSA_015,F_MUSA_015,MUSA,9,Poultry,Agro-vet shop,Only during outbreaks,No,Unreliable power,No,Yes,Yes,Suspected damaged,Yes,Yes,Not sure,No
+S_F_MUSA_016,F_MUSA_016,MUSA,10,Cattle;Pigs;Poultry,Private veterinarian,Occasionally,No,Distance,No,Yes,No,Suspected damaged,Yes,No,Not sure,Yes
+S_F_MUSA_017,F_MUSA_017,MUSA,2,Cattle;Poultry,Private veterinarian,Occasionally,Yes,Stock-out,No,No,Yes,Expired,Yes,Yes,No,No
+S_F_MUSA_018,F_MUSA_018,MUSA,11,Cattle;Pigs;Poultry,Private veterinarian,Regular schedule,Yes,Unreliable power,Yes,Yes,No,Expired,Yes,Yes,No,Not sure
+S_F_MUSA_019,F_MUSA_019,MUSA,8,Pigs;Poultry,Private veterinarian,Occasionally,Yes,Limited veterinary personnel,Yes,Yes,No,Warm,No,No,Not sure,Not sure
+S_F_MUSA_020,F_MUSA_020,MUSA,14,Cattle;Poultry,Public campaign,Regular schedule,No,Distance,Yes,No,Yes,Suspected damaged,Yes,No,Not sure,Yes
+S_F_MUSA_021,F_MUSA_021,MUSA,4,Poultry,Agro-vet shop,Occasionally,No,Stock-out,No,No,Yes,Warm,Yes,Yes,No,No
+S_F_MUSA_022,F_MUSA_022,MUSA,13,Cattle;Pigs;Poultry,Cooperative,Rarely,Yes,Distance,Yes,Yes,Yes,Warm,No,No,Not sure,Not sure
+S_F_MUSA_023,F_MUSA_023,MUSA,19,Cattle;Poultry,Private veterinarian,Only during outbreaks,Yes,Poor roads,Yes,No,No,None,Yes,Yes,Yes,Not sure
+S_F_MUSA_024,F_MUSA_024,MUSA,16,Cattle;Poultry,Public campaign,Regular schedule,No,Poor roads,Yes,Yes,Yes,Suspected damaged,No,Yes,Not sure,Not sure
+S_F_MUSA_025,F_MUSA_025,MUSA,23,Cattle;Pigs,Public campaign,Regular schedule,Yes,Poor roads,Yes,No,Yes,Expired,Yes,Yes,Yes,No
+S_F_MUSA_026,F_MUSA_026,MUSA,6,Cattle;Pigs;Poultry,Private veterinarian,Occasionally,Yes,Poor roads,No,No,No,Suspected damaged,Yes,No,No,No
+S_F_MUSA_027,F_MUSA_027,MUSA,18,Cattle,Agro-vet shop,Regular schedule,No,Limited veterinary personnel,No,No,No,None,Yes,Yes,Yes,No
+S_F_MUSA_028,F_MUSA_028,MUSA,13,Cattle;Pigs;Poultry,Private veterinarian,Only during outbreaks,Yes,Poor roads,No,No,No,Suspected damaged,Yes,Yes,Not sure,No
+S_F_HUYE_001,F_HUYE_001,HUYE,9,Cattle;Pigs;Poultry,Private veterinarian,Occasionally,No,Distance,No,No,Yes,Warm,Yes,No,Not sure,Yes
+S_F_HUYE_002,F_HUYE_002,HUYE,25,Cattle;Poultry,Cooperative,Regular schedule,Yes,Unreliable power,No,No,Yes,Suspected damaged,Yes,Yes,Not sure,No
+S_F_HUYE_003,F_HUYE_003,HUYE,21,Cattle;Pigs;Poultry,Public campaign,Occasionally,Yes,Unreliable power,No,Yes,Yes,Suspected damaged,No,Yes,Not sure,Not sure
+S_F_HUYE_004,F_HUYE_004,HUYE,24,Cattle;Pigs;Poultry,Public campaign,Regular schedule,No,Limited veterinary personnel,Yes,No,No,Suspected damaged,Yes,No,No,No
+S_F_HUYE_005,F_HUYE_005,HUYE,18,Cattle;Pigs;Poultry,Public campaign,Only during outbreaks,Yes,Unreliable power,No,Yes,No,Suspected damaged,Yes,Yes,Yes,Yes
+S_F_HUYE_006,F_HUYE_006,HUYE,4,Poultry,Agro-vet shop,Regular schedule,Yes,Stock-out,No,No,No,Suspected damaged,No,Yes,Not sure,Not sure
+S_F_HUYE_007,F_HUYE_007,HUYE,3,Cattle;Poultry,Agro-vet shop,Occasionally,Yes,Stock-out,Yes,Yes,Yes,Suspected damaged,Yes,No,Not sure,Yes
+S_F_HUYE_008,F_HUYE_008,HUYE,25,Cattle;Pigs;Poultry,Private veterinarian,Rarely,Yes,Cost,Yes,No,No,Warm,Yes,No,Yes,Yes
+S_F_HUYE_009,F_HUYE_009,HUYE,29,Pigs;Poultry,Public campaign,Only during outbreaks,No,Cost,No,No,No,None,No,Yes,Not sure,Yes
+S_F_HUYE_010,F_HUYE_010,HUYE,19,Cattle;Poultry,Private veterinarian,Occasionally,Yes,Limited veterinary personnel,Yes,Yes,Yes,Expired,Yes,No,Not sure,Not sure
+S_F_HUYE_011,F_HUYE_011,HUYE,11,Cattle;Pigs,Cooperative,Regular schedule,Yes,Poor roads,No,Yes,Yes,Warm,Yes,No,Yes,Not sure
+S_F_HUYE_012,F_HUYE_012,HUYE,16,Poultry,Cooperative,Only during outbreaks,Yes,Poor roads,Yes,No,No,Frozen,Yes,No,Not sure,Not sure
+S_F_HUYE_013,F_HUYE_013,HUYE,19,Cattle;Pigs;Poultry,Agro-vet shop,Only during outbreaks,No,Cost,No,No,Yes,Expired,No,No,No,Not sure
+S_F_HUYE_014,F_HUYE_014,HUYE,20,Cattle;Pigs;Poultry,Cooperative,Regular schedule,Yes,Stock-out,Yes,No,Yes,Suspected damaged,Yes,No,No,Not sure
+S_F_HUYE_015,F_HUYE_015,HUYE,2,Cattle,Agro-vet shop,Occasionally,Yes,Cost,Yes,No,No,Expired,No,No,Not sure,Yes
+S_F_HUYE_016,F_HUYE_016,HUYE,11,Cattle;Poultry,Public campaign,Only during outbreaks,No,Unreliable power,No,No,No,Frozen,No,No,Not sure,No
+S_F_HUYE_017,F_HUYE_017,HUYE,30,Pigs;Poultry,Private veterinarian,Rarely,No,Stock-out,Yes,No,Yes,Frozen,No,Yes,Yes,Not sure
+S_F_HUYE_018,F_HUYE_018,HUYE,9,Cattle,Cooperative,Occasionally,No,Poor roads,Yes,Yes,Yes,Suspected damaged,No,No,Not sure,Yes
+S_F_HUYE_019,F_HUYE_019,HUYE,9,Cattle;Pigs,Cooperative,Only during outbreaks,No,Cost,No,No,Yes,None,No,No,No,No
+S_F_HUYE_020,F_HUYE_020,HUYE,24,Pigs;Poultry,Agro-vet shop,Rarely,No,Stock-out,Yes,No,Yes,Frozen,Yes,Yes,No,No
+S_F_HUYE_021,F_HUYE_021,HUYE,22,Cattle;Pigs;Poultry,Cooperative,Rarely,Yes,Poor roads,No,No,Yes,Frozen,No,No,Not sure,Not sure
+S_F_HUYE_022,F_HUYE_022,HUYE,24,Cattle;Pigs;Poultry,Public campaign,Occasionally,Yes,Poor roads,Yes,Yes,Yes,None,Yes,Yes,No,Not sure
+S_F_HUYE_023,F_HUYE_023,HUYE,28,Pigs;Poultry,Agro-vet shop,Rarely,Yes,Unreliable power,Yes,No,No,Suspected damaged,No,No,No,Not sure
+S_F_HUYE_024,F_HUYE_024,HUYE,18,Cattle;Pigs;Poultry,Agro-vet shop,Occasionally,No,Limited veterinary personnel,No,No,Yes,Frozen,No,No,Yes,No
+S_F_HUYE_025,F_HUYE_025,HUYE,9,Cattle;Pigs,Cooperative,Occasionally,No,Distance,Yes,Yes,Yes,Frozen,Yes,No,No,Yes
+S_F_HUYE_026,F_HUYE_026,HUYE,9,Cattle;Pigs;Poultry,Cooperative,Regular schedule,Yes,Unreliable power,Yes,No,No,Frozen,Yes,Yes,No,Not sure
+S_F_HUYE_027,F_HUYE_027,HUYE,4,Cattle;Poultry,Private veterinarian,Rarely,No,Distance,Yes,No,Yes,None,Yes,Yes,Yes,Not sure
+S_F_HUYE_028,F_HUYE_028,HUYE,29,Cattle;Pigs;Poultry,Cooperative,Occasionally,Yes,Unreliable power,No,No,Yes,Expired,Yes,No,Not sure,No
+S_F_RUBA_001,F_RUBA_001,RUBA,21,Cattle;Pigs;Poultry,Cooperative,Occasionally,Yes,Limited veterinary personnel,No,Yes,No,Warm,No,Yes,Not sure,Not sure
+S_F_RUBA_002,F_RUBA_002,RUBA,2,Pigs;Poultry,Agro-vet shop,Occasionally,Yes,Distance,Yes,No,Yes,None,Yes,No,Not sure,Not sure
+S_F_RUBA_003,F_RUBA_003,RUBA,18,Cattle;Poultry,Cooperative,Regular schedule,No,Unreliable power,No,No,Yes,Frozen,Yes,No,Not sure,No
+S_F_RUBA_004,F_RUBA_004,RUBA,13,Pigs;Poultry,Public campaign,Regular schedule,No,Limited veterinary personnel,Yes,Yes,No,Warm,No,Yes,Yes,No
+S_F_RUBA_005,F_RUBA_005,RUBA,3,Cattle;Poultry,Agro-vet shop,Rarely,Yes,Poor roads,Yes,No,Yes,Suspected damaged,No,Yes,Yes,No
+S_F_RUBA_006,F_RUBA_006,RUBA,15,Cattle;Pigs;Poultry,Public campaign,Occasionally,No,Stock-out,No,Yes,Yes,Expired,Yes,No,Not sure,Not sure
+S_F_RUBA_007,F_RUBA_007,RUBA,11,Poultry,Public campaign,Regular schedule,No,Poor roads,No,No,Yes,Expired,No,Yes,No,Yes
+S_F_RUBA_008,F_RUBA_008,RUBA,7,Pigs;Poultry,Private veterinarian,Occasionally,No,Limited veterinary personnel,No,Yes,Yes,None,Yes,No,Yes,Yes
+S_F_RUBA_009,F_RUBA_009,RUBA,20,Cattle;Pigs;Poultry,Public campaign,Occasionally,Yes,Limited veterinary personnel,No,Yes,Yes,Frozen,No,No,No,No
+S_F_RUBA_010,F_RUBA_010,RUBA,22,Pigs;Poultry,Private veterinarian,Rarely,Yes,Limited veterinary personnel,Yes,No,No,Suspected damaged,No,No,Not sure,Yes
+S_F_RUBA_011,F_RUBA_011,RUBA,5,Cattle;Pigs,Public campaign,Only during outbreaks,No,Poor roads,No,No,No,Frozen,Yes,Yes,Yes,Yes
+S_F_RUBA_012,F_RUBA_012,RUBA,25,Pigs;Poultry,Public campaign,Only during outbreaks,No,Cost,Yes,Yes,Yes,Frozen,No,No,Not sure,No
+S_F_RUBA_013,F_RUBA_013,RUBA,18,Cattle;Pigs;Poultry,Cooperative,Regular schedule,No,Limited veterinary personnel,Yes,Yes,No,None,No,No,No,No
+S_F_RUBA_014,F_RUBA_014,RUBA,7,Cattle;Pigs;Poultry,Cooperative,Regular schedule,No,Stock-out,Yes,Yes,Yes,Warm,No,No,Yes,Not sure
+S_F_RUBA_015,F_RUBA_015,RUBA,25,Cattle;Poultry,Cooperative,Only during outbreaks,Yes,Distance,Yes,Yes,Yes,Suspected damaged,No,Yes,No,No
+S_F_RUBA_016,F_RUBA_016,RUBA,19,Pigs;Poultry,Agro-vet shop,Only during outbreaks,Yes,Distance,Yes,No,Yes,Frozen,No,Yes,No,Not sure
+S_F_RUBA_017,F_RUBA_017,RUBA,24,Pigs;Poultry,Public campaign,Rarely,No,Poor roads,No,No,No,Frozen,No,No,No,Yes
+S_F_RUBA_018,F_RUBA_018,RUBA,18,Cattle;Pigs,Agro-vet shop,Regular schedule,Yes,Unreliable power,No,No,No,Suspected damaged,Yes,Yes,Yes,No
+S_F_RUBA_019,F_RUBA_019,RUBA,26,Cattle;Poultry,Agro-vet shop,Regular schedule,Yes,Stock-out,Yes,No,No,Suspected damaged,Yes,No,Yes,Not sure
+S_F_RUBA_020,F_RUBA_020,RUBA,7,Cattle;Poultry,Agro-vet shop,Rarely,No,Stock-out,Yes,Yes,Yes,Frozen,Yes,No,No,Not sure
+S_F_RUBA_021,F_RUBA_021,RUBA,9,Cattle;Pigs;Poultry,Agro-vet shop,Rarely,Yes,Stock-out,Yes,Yes,No,Warm,Yes,Yes,Yes,Not sure
+S_F_RUBA_022,F_RUBA_022,RUBA,21,Cattle;Poultry,Cooperative,Only during outbreaks,No,Stock-out,Yes,Yes,No,Suspected damaged,Yes,Yes,Not sure,No
+S_F_RUBA_023,F_RUBA_023,RUBA,6,Cattle;Pigs,Agro-vet shop,Only during outbreaks,Yes,Limited veterinary personnel,Yes,No,Yes,Expired,Yes,No,Not sure,No
+S_F_RUBA_024,F_RUBA_024,RUBA,19,Cattle;Pigs;Poultry,Cooperative,Only during outbreaks,Yes,Poor roads,Yes,No,No,Warm,Yes,No,No,No
+S_F_RUBA_025,F_RUBA_025,RUBA,30,Cattle;Pigs;Poultry,Cooperative,Only during outbreaks,Yes,Limited veterinary personnel,Yes,No,Yes,Expired,Yes,No,Not sure,Yes
+S_F_RUBA_026,F_RUBA_026,RUBA,10,Cattle;Pigs,Private veterinarian,Occasionally,Yes,Distance,Yes,Yes,No,None,Yes,Yes,Yes,Not sure
+S_F_RUBA_027,F_RUBA_027,RUBA,19,Cattle;Poultry,Agro-vet shop,Regular schedule,Yes,Limited veterinary personnel,No,No,Yes,Suspected damaged,No,Yes,Yes,Not sure
+S_F_RUBA_028,F_RUBA_028,RUBA,14,Cattle;Pigs;Poultry,Agro-vet shop,Only during outbreaks,No,Cost,Yes,No,No,Warm,No,Yes,Not sure,Yes

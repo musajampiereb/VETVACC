@@ -1,0 +1,16 @@
+current_node_id,current_district,batches,remaining_doses,effective_doses_remaining,mean_potency,quarantine_batches,warning_batches,node_id,facility_name,district,type,lat,lon,storage_capacity_doses,has_refrigerator,has_cold_room,has_backup_power,temperature_monitoring,power_reliability
+N005,Rwamagana,1,9496,8936,0.9410652140061929,1,0,N005,Rwamagana Veterinary Clinic 5,Rwamagana,veterinary_clinic,-1.9149749094076505,30.429008947382982,11884,1,0,1,thermometer,medium
+N006,Rwamagana,1,6577,6241,0.948836948209461,0,1,N006,Rwamagana Veterinary Clinic 6,Rwamagana,veterinary_clinic,-1.8777991050721672,30.419031679555037,10893,1,0,0,manual_log,high
+N010,Nyagatare,2,15886,13448,0.847289126657853,1,1,N010,Nyagatare Agrovet 10,Nyagatare,agrovet,-1.311804610947949,30.34970943548023,34573,0,0,1,thermometer,high
+N012,Nyagatare,2,14724,11312,0.7833490041293986,2,0,N012,Nyagatare Veterinary Clinic 12,Nyagatare,veterinary_clinic,-1.2905814526673551,30.31998629321511,30522,1,0,1,thermometer,low
+N015,Bugesera,2,12306,11490,0.9376050609152646,0,1,N015,Bugesera District Store 15,Bugesera,district_store,-2.2574363635246266,30.18810159893702,12621,1,1,1,thermometer,high
+N016,Bugesera,1,8289,7814,0.9427444594586941,0,1,N016,Bugesera Agrovet 16,Bugesera,agrovet,-2.186872468890891,30.179223491208266,32241,1,0,0,continuous_logger,medium
+N017,Bugesera,1,7307,6951,0.9513334890354836,0,1,N017,Bugesera Agrovet 17,Bugesera,agrovet,-2.1337608257461427,30.129267637527224,6442,1,0,0,continuous_logger,medium
+N022,Musanze,1,9843,9688,0.9842506681222577,0,0,N022,Musanze District Store 22,Musanze,district_store,-1.5029898730382811,29.654049309168407,15387,1,0,1,thermometer,medium
+N024,Musanze,1,2247,2227,0.991005412771338,0,0,N024,Musanze Agrovet 24,Musanze,agrovet,-1.5975361556310304,29.65640341986468,32760,1,0,0,thermometer,medium
+N028,Musanze,1,3885,3676,0.9461391880371494,0,1,N028,Musanze Veterinary Clinic 28,Musanze,veterinary_clinic,-1.5886014358331384,29.65286538673724,6641,1,0,0,continuous_logger,medium
+N029,Huye,1,10391,10246,0.986070888970653,0,0,N029,Huye District Store 29,Huye,district_store,-2.636805270226969,29.76308741378701,15679,1,0,1,thermometer,high
+N030,Huye,1,2602,2215,0.8513337839570931,0,1,N030,Huye Agrovet 30,Huye,agrovet,-2.6035621237830804,29.698854448087037,21893,1,0,1,thermometer,medium
+N031,Huye,3,20398,17959,0.8749862728392813,1,1,N031,Huye Agrovet 31,Huye,agrovet,-2.7268101723218336,29.733496675078495,10619,1,0,1,continuous_logger,low
+N032,Huye,1,5406,4788,0.8857232197451786,1,0,N032,Huye Agrovet 32,Huye,agrovet,-2.631929669049714,29.70142012271892,6628,1,0,1,manual_log,medium
+N036,Rubavu,1,3254,3103,0.9534543079023385,0,0,N036,Rubavu District Store 36,Rubavu,district_store,-1.707051446948261,29.207451339333623,18437,1,1,1,continuous_logger,medium

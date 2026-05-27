@@ -1,0 +1,21 @@
+batch_id,product_id,lot_number,current_node_id,current_district,remaining_doses,potency_retained,thermal_equivalent_days,hours_out_of_range,freeze_events,heat_events,minimum_threshold,potency_status,recommended_action,effective_doses_remaining
+B00001,FMD_Cattle,LOT-FMD_Cattle-001,N017,Bugesera,7307,0.9513334890354836,5.038385084985617,10.0,0,5,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",6951
+B00002,FMD_Cattle,LOT-FMD_Cattle-002,N030,Huye,2602,0.8513337839570931,16.254224842811286,139.0,0,70,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",2215
+B00003,FMD_Cattle,LOT-FMD_Cattle-003,N036,Rubavu,3254,0.9534543079023385,4.813500476654896,4.0,0,1,0.8,potent,Continue standard cold-chain handling.,3103
+B00004,FMD_Cattle,LOT-FMD_Cattle-004,N015,Bugesera,5676,0.9882980964401897,1.1887283132606294,2.0,0,1,0.8,potent,Continue standard cold-chain handling.,5610
+B00005,FMD_Cattle,LOT-FMD_Cattle-005,N006,Rwamagana,6577,0.948836948209461,5.303753322450495,21.0,0,11,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",6241
+B00006,RVF_Cattle,LOT-RVF_Cattle-006,N028,Musanze,3885,0.9461391880371494,6.789430977035818,40.0,0,20,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",3676
+B00007,RVF_Cattle,LOT-RVF_Cattle-007,N022,Musanze,9843,0.9842506681222577,1.9466961955044377,2.0,0,1,0.8,potent,Continue standard cold-chain handling.,9688
+B00008,RVF_Cattle,LOT-RVF_Cattle-008,N010,Nyagatare,7900,0.989868848741951,1.2487099122793928,12.0,0,6,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",7820
+B00009,RVF_Cattle,LOT-RVF_Cattle-009,N024,Musanze,2247,0.991005412771338,1.1079883959723487,6.0,0,0,0.8,potent,Continue standard cold-chain handling.,2227
+B00010,RVF_Cattle,LOT-RVF_Cattle-010,N016,Bugesera,8289,0.9427444594586941,7.230212902390151,35.0,0,18,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",7814
+B00011,ND_Poultry,LOT-ND_Poultry-011,N005,Rwamagana,9496,0.9410652140061929,4.819836586543342,26.0,1,12,0.8,quarantine_review,"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use.",8936
+B00012,ND_Poultry,LOT-ND_Poultry-012,N012,Nyagatare,6141,0.8743137740895172,10.65773319815249,61.0,1,30,0.8,quarantine_review,"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use.",5369
+B00013,ND_Poultry,LOT-ND_Poultry-013,N015,Bugesera,6630,0.8869120253903394,9.522539791749685,70.0,0,36,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",5880
+B00014,ND_Poultry,LOT-ND_Poultry-014,N029,Huye,10391,0.986070888970653,1.1130200796058431,2.0,0,1,0.8,potent,Continue standard cold-chain handling.,10246
+B00015,ND_Poultry,LOT-ND_Poultry-015,N032,Huye,5406,0.8857232197451786,9.628968494313074,73.0,2,34,0.8,quarantine_review,"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use.",4788
+B00016,SE_Pigs,LOT-SE_Pigs-016,N012,Nyagatare,8583,0.69238423416928,8.648829089976061,12.0,2,2,0.8,quarantine_review,"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use.",5943
+B00017,SE_Pigs,LOT-SE_Pigs-017,N031,Huye,2561,0.9328674057222245,7.519204387960773,48.0,0,24,0.8,warning,"Use first if approved, intensify monitoring, avoid further long transport.",2389
+B00018,SE_Pigs,LOT-SE_Pigs-018,N031,Huye,7286,0.6994986523865355,7.5426988221196005,56.0,1,27,0.8,quarantine_review,"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use.",5097
+B00019,SE_Pigs,LOT-SE_Pigs-019,N010,Nyagatare,7986,0.7047094045737552,6.739659613443819,12.0,1,5,0.8,quarantine_review,"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use.",5628
+B00020,SE_Pigs,LOT-SE_Pigs-020,N031,Huye,10551,0.9925927604090843,0.804462200871182,2.0,0,0,0.8,potent,Continue standard cold-chain handling.,10473

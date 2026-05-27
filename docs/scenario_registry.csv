@@ -1,0 +1,5 @@
+scenario_id,description,cch_enabled,uav_enabled
+baseline,Current system,0,0
+cch,Community cooling hubs,1,0
+uav,Drone-supported delivery,0,1
+combined,CCH plus UAV,1,1

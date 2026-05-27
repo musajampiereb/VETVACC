@@ -1,0 +1,43 @@
+facility_id,district_id,equipment_type,functional,storage_capacity_litres,integrated_thermometer,data_logger_present,alarm_available,temp_records_30d,excursions_documented,storage_practice_score,power_reliability,transport_readiness_score,facility_rating
+N_RWAM_01,RWAM,Freezer,Yes,250,Yes,No,Yes,No,Yes,2,Frequent outages,3,Fully functional
+N_RWAM_02,RWAM,None,No,120,No,No,No,No,Yes,5,Reliable,5,Moderate gaps
+N_RWAM_03,RWAM,Refrigerator,Yes,250,No,No,Yes,No,No,4,Frequent outages,3,Moderate gaps
+N_RWAM_04,RWAM,None,No,250,Yes,No,Yes,No,Yes,1,Reliable,4,Moderate gaps
+N_RWAM_05,RWAM,Cold room,Yes,250,Yes,Yes,Yes,No,No,1,Frequent outages,4,Minor gaps
+N_RWAM_06,RWAM,Refrigerator,No,50,No,No,Yes,Yes,Yes,2,Frequent outages,1,Moderate gaps
+N_RWAM_07,RWAM,Refrigerator,No,80,No,No,No,Yes,Yes,2,Reliable,5,Major gaps
+N_NYAG_01,NYAG,None,No,80,No,No,Yes,Yes,No,5,Frequent outages,2,Major gaps
+N_NYAG_02,NYAG,Refrigerator,No,120,No,No,No,Yes,No,2,Reliable,3,Minor gaps
+N_NYAG_03,NYAG,Refrigerator,Yes,250,Yes,No,No,Yes,No,2,Occasional outages,5,Minor gaps
+N_NYAG_04,NYAG,Freezer,No,50,Yes,No,No,No,Yes,1,Frequent outages,1,Major gaps
+N_NYAG_05,NYAG,Refrigerator,Yes,500,Yes,No,No,Yes,Yes,4,Occasional outages,4,Non-functional
+N_NYAG_06,NYAG,Refrigerator,Yes,250,No,No,Yes,Yes,No,2,Occasional outages,1,Fully functional
+N_NYAG_07,NYAG,Refrigerator,Yes,80,Yes,No,No,Yes,No,3,Occasional outages,1,Minor gaps
+N_BUGE_01,BUGE,Refrigerator,Yes,250,Yes,No,No,Yes,No,3,Reliable,1,Non-functional
+N_BUGE_02,BUGE,Freezer,No,50,Yes,No,No,Yes,No,3,Frequent outages,5,Non-functional
+N_BUGE_03,BUGE,None,No,50,Yes,No,No,Yes,Yes,4,Frequent outages,3,Major gaps
+N_BUGE_04,BUGE,Freezer,Yes,50,Yes,No,No,No,No,3,Frequent outages,4,Fully functional
+N_BUGE_05,BUGE,Refrigerator,No,120,Yes,No,Yes,No,Yes,1,Reliable,5,Moderate gaps
+N_BUGE_06,BUGE,None,No,80,Yes,No,No,Yes,Yes,2,Reliable,4,Fully functional
+N_BUGE_07,BUGE,Refrigerator,Yes,500,Yes,No,Yes,Yes,Yes,5,Reliable,5,Minor gaps
+N_MUSA_01,MUSA,Cold room,No,50,Yes,Yes,Yes,No,No,1,Occasional outages,3,Major gaps
+N_MUSA_02,MUSA,Cold room,Yes,80,Yes,No,No,No,No,5,Frequent outages,3,Major gaps
+N_MUSA_03,MUSA,Refrigerator,Yes,250,Yes,No,Yes,No,No,4,Frequent outages,3,Non-functional
+N_MUSA_04,MUSA,None,No,50,Yes,No,No,No,No,5,Occasional outages,5,Moderate gaps
+N_MUSA_05,MUSA,Refrigerator,Yes,250,No,No,No,No,No,1,Frequent outages,4,Non-functional
+N_MUSA_06,MUSA,None,No,50,Yes,No,Yes,No,No,1,Frequent outages,5,Major gaps
+N_MUSA_07,MUSA,Refrigerator,Yes,250,Yes,No,No,No,Yes,2,Occasional outages,3,Moderate gaps
+N_HUYE_01,HUYE,Freezer,Yes,50,Yes,No,No,No,Yes,4,Frequent outages,2,Minor gaps
+N_HUYE_02,HUYE,Freezer,No,80,Yes,No,No,Yes,No,4,Frequent outages,3,Moderate gaps
+N_HUYE_03,HUYE,Freezer,No,250,Yes,Yes,No,No,Yes,2,Frequent outages,3,Non-functional
+N_HUYE_04,HUYE,Refrigerator,Yes,120,Yes,No,Yes,Yes,No,3,Reliable,4,Major gaps
+N_HUYE_05,HUYE,Refrigerator,Yes,250,No,No,Yes,No,Yes,5,Reliable,3,Minor gaps
+N_HUYE_06,HUYE,Refrigerator,No,500,Yes,No,Yes,Yes,No,5,Frequent outages,4,Moderate gaps
+N_HUYE_07,HUYE,Cold room,No,250,No,No,Yes,No,Yes,2,Reliable,1,Minor gaps
+N_RUBA_01,RUBA,Refrigerator,Yes,50,Yes,No,Yes,No,Yes,3,Reliable,3,Fully functional
+N_RUBA_02,RUBA,Refrigerator,Yes,50,Yes,Yes,Yes,Yes,Yes,4,Occasional outages,3,Minor gaps
+N_RUBA_03,RUBA,Refrigerator,No,500,Yes,No,Yes,No,No,4,Reliable,4,Moderate gaps
+N_RUBA_04,RUBA,None,No,120,Yes,No,No,No,No,5,Occasional outages,3,Minor gaps
+N_RUBA_05,RUBA,Refrigerator,Yes,80,Yes,No,No,Yes,Yes,3,Occasional outages,2,Major gaps
+N_RUBA_06,RUBA,Refrigerator,Yes,250,No,No,No,Yes,No,4,Occasional outages,1,Major gaps
+N_RUBA_07,RUBA,Refrigerator,Yes,80,Yes,No,Yes,Yes,Yes,3,Occasional outages,3,Minor gaps

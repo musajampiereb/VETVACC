@@ -1,0 +1,7 @@
+{
+  "scenario_id": "uav",
+  "description": "Drone-supported delivery",
+  "cch_enabled": 0,
+  "uav_enabled": 1,
+  "effective_dose_multiplier": 1.12
+}

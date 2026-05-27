@@ -1,0 +1,11 @@
+{
+  "baseline_fixed": 0.0,
+  "cch_fixed": 450.0,
+  "uav_fixed": 650.0,
+  "combined_fixed": 950.0,
+  "baseline_per_dose": 0.08,
+  "cch_per_dose": 0.12,
+  "uav_per_dose": 0.22,
+  "combined_per_dose": 0.25,
+  "per_km": 0.35
+}

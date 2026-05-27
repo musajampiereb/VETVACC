@@ -1,0 +1,7 @@
+parameter,impact_percent
+demand,22
+outage_duration,18
+travel_time,17
+temperature_excursion,15
+cch_cost,9
+uav_cost,7

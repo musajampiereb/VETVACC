@@ -1,0 +1,5 @@
+dir.create('data/model_inputs', recursive=TRUE, showWarnings=FALSE)
+out <- read.csv('data/synthetic_test_data/outages.csv')
+out$outage_risk_score <- pmin(1, (out$outages_per_month * out$mean_duration_hours)/160)
+write.csv(out, 'data/model_inputs/outage_scenarios.csv', row.names=FALSE)
+cat('Outage module complete\n')

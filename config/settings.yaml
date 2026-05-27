@@ -1,0 +1,5 @@
+project_name: VetVacc Rwanda Veterinary Vaccine Cold Chain Model
+pilot_districts: [Rwamagana, Nyagatare, Bugesera, Musanze, Huye, Rubavu]
+base_currency: USD
+random_seed: 42
+synthetic_data: true

@@ -1,0 +1,6 @@
+raw_data: data/raw
+synthetic_data: data/synthetic_test_data
+processed_data: data/processed
+model_inputs: data/model_inputs
+model_outputs: data/model_outputs
+reports: reports

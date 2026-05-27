@@ -1,0 +1,7 @@
+district_id,district,province,lat,lon,cattle_density_score,pig_density_score,poultry_density_score,production_diversity_score,distance_supply_score,road_access_score,electricity_risk_score,stockout_spoilage_score,one_health_score,data_access_score,selected_for_study
+RWAM,Rwamagana,Eastern,-1.95,30.43,2,2,4,3,3,3,2,2,5,4,Yes
+NYAG,Nyagatare,Eastern,-1.3,30.33,2,2,2,3,3,2,3,5,3,4,Yes
+BUGE,Bugesera,Eastern,-2.22,30.13,4,2,3,5,4,4,3,3,4,3,Yes
+MUSA,Musanze,Northern,-1.5,29.63,2,5,2,4,4,4,2,5,5,3,Yes
+HUYE,Huye,Southern,-2.6,29.74,5,2,4,4,3,2,2,3,4,3,Yes
+RUBA,Rubavu,Western,-1.68,29.26,3,2,5,4,5,4,3,4,4,3,Yes

@@ -1,0 +1,43 @@
+node_id,facility_name,district_id,district,sector,cell,lat,lon,facility_type,ownership,receives_from,supplies_to,species_served,offers_vaccination,transports_to_farms,cold_storage_equipment,temperature_monitoring_device,power_source,backup_power,spoilage_reported,stockouts_experienced
+N_RWAM_01,Rwamagana District store 1,RWAM,Rwamagana,Sector_3,Cell_17,-2.017702,30.475402,District store,Private,National store,Farms; vets; agro-vets,Pigs,No,No,Freezer,Thermometer,Generator,Yes,Yes,Yes
+N_RWAM_02,Rwamagana Veterinary clinic 2,RWAM,Rwamagana,Sector_8,Cell_13,-1.953803,30.426203,Veterinary clinic,Mixed,N_RWAM_01,Farms; vets; agro-vets,Pigs,No,No,None,None,Mixed,Yes,No,Yes
+N_RWAM_03,Rwamagana Agro-vet shop 3,RWAM,Rwamagana,Sector_2,Cell_1,-1.9642,30.434042,Agro-vet shop,Mixed,N_RWAM_01,Farms; vets; agro-vets,Mixed livestock,No,Yes,Refrigerator,None,Generator,Yes,No,Yes
+N_RWAM_04,Rwamagana Agro-vet shop 4,RWAM,Rwamagana,Sector_7,Cell_13,-1.976775,30.359609,Agro-vet shop,Private,N_RWAM_01,Farms; vets; agro-vets,Pigs,No,Yes,None,Thermometer,Mixed,Yes,Yes,No
+N_RWAM_05,Rwamagana Agro-vet shop 5,RWAM,Rwamagana,Sector_8,Cell_16,-1.960231,30.485048,Agro-vet shop,Public,N_RWAM_01,Farms; vets; agro-vets,Pigs,Yes,No,Cold room,Data logger,Mixed,Yes,Yes,No
+N_RWAM_06,Rwamagana Agro-vet shop 6,RWAM,Rwamagana,Sector_8,Cell_13,-2.019921,30.436488,Agro-vet shop,Private,N_RWAM_01,Farms; vets; agro-vets,Mixed livestock,No,Yes,Refrigerator,None,Grid,Yes,No,Yes
+N_RWAM_07,Rwamagana Private distributor 7,RWAM,Rwamagana,Sector_2,Cell_4,-1.950457,30.477868,Private distributor,Public,N_RWAM_01,Farms; vets; agro-vets,Cattle,Yes,No,Refrigerator,None,Generator,Yes,No,No
+N_NYAG_01,Nyagatare District store 1,NYAG,Nyagatare,Sector_2,Cell_1,-1.378844,30.398182,District store,Mixed,National store,Farms; vets; agro-vets,Poultry,No,No,None,None,Solar,No,Yes,Yes
+N_NYAG_02,Nyagatare Agro-vet shop 2,NYAG,Nyagatare,Sector_8,Cell_16,-1.351788,30.357223,Agro-vet shop,Public,N_NYAG_01,Farms; vets; agro-vets,Cattle,No,No,Refrigerator,None,Solar,Yes,No,No
+N_NYAG_03,Nyagatare Private distributor 3,NYAG,Nyagatare,Sector_7,Cell_8,-1.368235,30.343615,Private distributor,Public,N_NYAG_01,Farms; vets; agro-vets,Mixed livestock,Yes,Yes,Refrigerator,Thermometer,None,Yes,No,Yes
+N_NYAG_04,Nyagatare Agro-vet shop 4,NYAG,Nyagatare,Sector_2,Cell_14,-1.242884,30.328274,Agro-vet shop,Public,N_NYAG_01,Farms; vets; agro-vets,Mixed livestock,No,No,Freezer,Thermometer,Grid,Yes,No,Yes
+N_NYAG_05,Nyagatare Agro-vet shop 5,NYAG,Nyagatare,Sector_1,Cell_16,-1.272954,30.275888,Agro-vet shop,Private,N_NYAG_01,Farms; vets; agro-vets,Cattle,No,No,Refrigerator,Thermometer,Solar,Yes,No,Yes
+N_NYAG_06,Nyagatare Private distributor 6,NYAG,Nyagatare,Sector_4,Cell_5,-1.223,30.288181,Private distributor,Public,N_NYAG_01,Farms; vets; agro-vets,Mixed livestock,Yes,Yes,Refrigerator,None,Generator,Yes,No,No
+N_NYAG_07,Nyagatare Agro-vet shop 7,NYAG,Nyagatare,Sector_3,Cell_7,-1.29669,30.350364,Agro-vet shop,Private,N_NYAG_01,Farms; vets; agro-vets,Mixed livestock,Yes,No,Refrigerator,Digital monitor,Generator,No,No,No
+N_BUGE_01,Bugesera District store 1,BUGE,Bugesera,Sector_3,Cell_18,-2.254361,30.205713,District store,Mixed,National store,Farms; vets; agro-vets,Pigs,Yes,Yes,Refrigerator,Thermometer,Grid,Yes,Yes,No
+N_BUGE_02,Bugesera Veterinary clinic 2,BUGE,Bugesera,Sector_3,Cell_19,-2.183433,30.197567,Veterinary clinic,Private,N_BUGE_01,Farms; vets; agro-vets,Cattle,No,Yes,Freezer,Thermometer,Solar,No,Yes,No
+N_BUGE_03,Bugesera Private distributor 3,BUGE,Bugesera,Sector_7,Cell_12,-2.238222,30.051951,Private distributor,Private,N_BUGE_01,Farms; vets; agro-vets,Poultry,No,No,None,Thermometer,None,Yes,Yes,Yes
+N_BUGE_04,Bugesera Agro-vet shop 4,BUGE,Bugesera,Sector_4,Cell_6,-2.166835,30.096314,Agro-vet shop,Private,N_BUGE_01,Farms; vets; agro-vets,Cattle,No,No,Freezer,Digital monitor,Mixed,Yes,No,Yes
+N_BUGE_05,Bugesera Veterinary clinic 5,BUGE,Bugesera,Sector_3,Cell_19,-2.290638,30.101149,Veterinary clinic,Mixed,N_BUGE_01,Farms; vets; agro-vets,Pigs,No,Yes,Refrigerator,Thermometer,Grid,No,No,No
+N_BUGE_06,Bugesera Veterinary clinic 6,BUGE,Bugesera,Sector_2,Cell_7,-2.275271,30.085378,Veterinary clinic,Public,N_BUGE_01,Farms; vets; agro-vets,Cattle,No,No,None,Thermometer,Grid,Yes,Yes,Yes
+N_BUGE_07,Bugesera Private distributor 7,BUGE,Bugesera,Sector_1,Cell_7,-2.282749,30.176889,Private distributor,Mixed,N_BUGE_01,Farms; vets; agro-vets,Cattle,No,Yes,Refrigerator,Thermometer,Generator,No,Yes,Yes
+N_MUSA_01,Musanze District store 1,MUSA,Musanze,Sector_1,Cell_4,-1.432123,29.697276,District store,Mixed,National store,Farms; vets; agro-vets,Mixed livestock,No,Yes,Cold room,Data logger,Mixed,Yes,Yes,Yes
+N_MUSA_02,Musanze Veterinary clinic 2,MUSA,Musanze,Sector_7,Cell_10,-1.422406,29.618474,Veterinary clinic,Public,N_MUSA_01,Farms; vets; agro-vets,Mixed livestock,No,Yes,Cold room,Digital monitor,Grid,Yes,No,Yes
+N_MUSA_03,Musanze Veterinary clinic 3,MUSA,Musanze,Sector_8,Cell_17,-1.535377,29.67288,Veterinary clinic,Public,N_MUSA_01,Farms; vets; agro-vets,Cattle,No,No,Refrigerator,Thermometer,Mixed,No,Yes,Yes
+N_MUSA_04,Musanze Veterinary clinic 4,MUSA,Musanze,Sector_1,Cell_14,-1.43918,29.569061,Veterinary clinic,Private,N_MUSA_01,Farms; vets; agro-vets,Poultry,No,No,None,Thermometer,Mixed,Yes,Yes,Yes
+N_MUSA_05,Musanze Veterinary clinic 5,MUSA,Musanze,Sector_3,Cell_12,-1.52418,29.668729,Veterinary clinic,Public,N_MUSA_01,Farms; vets; agro-vets,Poultry,No,Yes,Refrigerator,None,Mixed,Yes,No,No
+N_MUSA_06,Musanze Private distributor 6,MUSA,Musanze,Sector_6,Cell_19,-1.564364,29.628137,Private distributor,Mixed,N_MUSA_01,Farms; vets; agro-vets,Pigs,No,No,None,Thermometer,None,No,No,Yes
+N_MUSA_07,Musanze Mobile provider 7,MUSA,Musanze,Sector_5,Cell_14,-1.473847,29.600136,Mobile provider,Private,N_MUSA_01,Farms; vets; agro-vets,Mixed livestock,No,No,Refrigerator,Digital monitor,None,No,Yes,Yes
+N_HUYE_01,Huye District store 1,HUYE,Huye,Sector_7,Cell_8,-2.661831,29.690707,District store,Public,National store,Farms; vets; agro-vets,Poultry,No,No,Freezer,Thermometer,None,Yes,No,No
+N_HUYE_02,Huye Private distributor 2,HUYE,Huye,Sector_5,Cell_16,-2.53847,29.698092,Private distributor,Public,N_HUYE_01,Farms; vets; agro-vets,Poultry,No,No,Freezer,Thermometer,Solar,Yes,No,Yes
+N_HUYE_03,Huye Private distributor 3,HUYE,Huye,Sector_1,Cell_8,-2.639523,29.72155,Private distributor,Mixed,N_HUYE_01,Farms; vets; agro-vets,Poultry,Yes,Yes,Freezer,Data logger,Mixed,Yes,No,Yes
+N_HUYE_04,Huye Private distributor 4,HUYE,Huye,Sector_8,Cell_1,-2.558084,29.76262,Private distributor,Public,N_HUYE_01,Farms; vets; agro-vets,Mixed livestock,Yes,Yes,Refrigerator,Thermometer,Mixed,No,Yes,No
+N_HUYE_05,Huye Agro-vet shop 5,HUYE,Huye,Sector_2,Cell_15,-2.648277,29.772202,Agro-vet shop,Public,N_HUYE_01,Farms; vets; agro-vets,Cattle,No,No,Refrigerator,None,None,Yes,No,Yes
+N_HUYE_06,Huye Mobile provider 6,HUYE,Huye,Sector_5,Cell_9,-2.642322,29.732156,Mobile provider,Public,N_HUYE_01,Farms; vets; agro-vets,Poultry,No,Yes,Refrigerator,Digital monitor,Grid,Yes,No,Yes
+N_HUYE_07,Huye Mobile provider 7,HUYE,Huye,Sector_3,Cell_9,-2.652821,29.738854,Mobile provider,Private,N_HUYE_01,Farms; vets; agro-vets,Mixed livestock,Yes,Yes,Cold room,None,Generator,Yes,No,Yes
+N_RUBA_01,Rubavu District store 1,RUBA,Rubavu,Sector_8,Cell_14,-1.741436,29.323228,District store,Private,National store,Farms; vets; agro-vets,Cattle,No,No,Refrigerator,Thermometer,None,Yes,No,No
+N_RUBA_02,Rubavu Mobile provider 2,RUBA,Rubavu,Sector_6,Cell_5,-1.75538,29.253637,Mobile provider,Mixed,N_RUBA_01,Farms; vets; agro-vets,Mixed livestock,No,No,Refrigerator,Data logger,None,Yes,Yes,No
+N_RUBA_03,Rubavu Private distributor 3,RUBA,Rubavu,Sector_3,Cell_12,-1.653517,29.313128,Private distributor,Mixed,N_RUBA_01,Farms; vets; agro-vets,Pigs,No,No,Refrigerator,Digital monitor,Mixed,No,No,No
+N_RUBA_04,Rubavu Agro-vet shop 4,RUBA,Rubavu,Sector_4,Cell_17,-1.691563,29.270966,Agro-vet shop,Mixed,N_RUBA_01,Farms; vets; agro-vets,Cattle,Yes,Yes,None,Digital monitor,None,No,No,No
+N_RUBA_05,Rubavu Agro-vet shop 5,RUBA,Rubavu,Sector_2,Cell_14,-1.6745,29.180936,Agro-vet shop,Public,N_RUBA_01,Farms; vets; agro-vets,Cattle,Yes,No,Refrigerator,Digital monitor,Mixed,No,No,No
+N_RUBA_06,Rubavu Mobile provider 6,RUBA,Rubavu,Sector_8,Cell_16,-1.684562,29.317567,Mobile provider,Mixed,N_RUBA_01,Farms; vets; agro-vets,Pigs,Yes,No,Refrigerator,None,None,Yes,No,Yes
+N_RUBA_07,Rubavu Veterinary clinic 7,RUBA,Rubavu,Sector_5,Cell_7,-1.684922,29.250098,Veterinary clinic,Mixed,N_RUBA_01,Farms; vets; agro-vets,Pigs,No,No,Refrigerator,Thermometer,Solar,Yes,No,No

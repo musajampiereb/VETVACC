@@ -1,0 +1,97 @@
+cluster_id,district_id,remoteness_class,dominant_species,intervention,intervention_score,recommended,reason
+CL_BUGE_INT_POU,BUGE,intermediate,poultry,baseline,0.646,No,Suitable where travel time and access gaps are low.
+CL_BUGE_INT_POU,BUGE,intermediate,poultry,cch,0.8957,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_BUGE_INT_POU,BUGE,intermediate,poultry,uav,0.8402,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_BUGE_INT_POU,BUGE,intermediate,poultry,combined,1.0299,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_BUGE_REM_CAT,BUGE,remote,cattle,baseline,0.3935,No,Suitable where travel time and access gaps are low.
+CL_BUGE_REM_CAT,BUGE,remote,cattle,cch,1.0108,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_BUGE_REM_CAT,BUGE,remote,cattle,uav,1.0015,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_BUGE_REM_CAT,BUGE,remote,cattle,combined,1.2368,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_BUGE_REM_PIG,BUGE,remote,pigs,baseline,0.2725,No,Suitable where travel time and access gaps are low.
+CL_BUGE_REM_PIG,BUGE,remote,pigs,cch,1.0658,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_BUGE_REM_PIG,BUGE,remote,pigs,uav,1.0785,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_BUGE_REM_PIG,BUGE,remote,pigs,combined,1.3485,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_BUGE_REM_POU,BUGE,remote,poultry,baseline,0.4985,No,Suitable where travel time and access gaps are low.
+CL_BUGE_REM_POU,BUGE,remote,poultry,cch,0.9615,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_BUGE_REM_POU,BUGE,remote,poultry,uav,0.9319,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_BUGE_REM_POU,BUGE,remote,poultry,combined,1.1493,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_INT_CAT,HUYE,intermediate,cattle,baseline,0.7119,No,Suitable where travel time and access gaps are low.
+CL_HUYE_INT_CAT,HUYE,intermediate,cattle,cch,0.8707,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_HUYE_INT_CAT,HUYE,intermediate,cattle,uav,0.7538,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_HUYE_INT_CAT,HUYE,intermediate,cattle,combined,0.9809,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_INT_POU,HUYE,intermediate,poultry,baseline,0.5535,No,Suitable where travel time and access gaps are low.
+CL_HUYE_INT_POU,HUYE,intermediate,poultry,cch,0.9426,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_HUYE_INT_POU,HUYE,intermediate,poultry,uav,0.8544,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_HUYE_INT_POU,HUYE,intermediate,poultry,combined,1.1104,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_REM_CAT,HUYE,remote,cattle,baseline,0.4782,No,Suitable where travel time and access gaps are low.
+CL_HUYE_REM_CAT,HUYE,remote,cattle,cch,0.977,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_HUYE_REM_CAT,HUYE,remote,cattle,uav,0.9025,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_HUYE_REM_CAT,HUYE,remote,cattle,combined,1.1722,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_REM_POU,HUYE,remote,poultry,baseline,0.46,No,Suitable where travel time and access gaps are low.
+CL_HUYE_REM_POU,HUYE,remote,poultry,cch,0.9839,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_HUYE_REM_POU,HUYE,remote,poultry,uav,0.9119,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_HUYE_REM_POU,HUYE,remote,poultry,combined,1.1857,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_INT_POU,MUSA,intermediate,poultry,baseline,0.6509,No,Suitable where travel time and access gaps are low.
+CL_MUSA_INT_POU,MUSA,intermediate,poultry,cch,0.9265,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_MUSA_INT_POU,MUSA,intermediate,poultry,uav,0.8242,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_MUSA_INT_POU,MUSA,intermediate,poultry,combined,1.0589,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_NEA_POU,MUSA,near,poultry,baseline,0.7361,No,Suitable where travel time and access gaps are low.
+CL_MUSA_NEA_POU,MUSA,near,poultry,cch,0.8877,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_MUSA_NEA_POU,MUSA,near,poultry,uav,0.7699,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_MUSA_NEA_POU,MUSA,near,poultry,combined,0.9891,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_REM_CAT,MUSA,remote,cattle,baseline,0.5266,No,Suitable where travel time and access gaps are low.
+CL_MUSA_REM_CAT,MUSA,remote,cattle,cch,0.983,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_MUSA_REM_CAT,MUSA,remote,cattle,uav,0.9033,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_MUSA_REM_CAT,MUSA,remote,cattle,combined,1.1606,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_REM_POU,MUSA,remote,poultry,baseline,0.4375,No,Suitable where travel time and access gaps are low.
+CL_MUSA_REM_POU,MUSA,remote,poultry,cch,1.022,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_MUSA_REM_POU,MUSA,remote,poultry,uav,0.9574,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_MUSA_REM_POU,MUSA,remote,poultry,combined,1.232,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_INT_CAT,NYAG,intermediate,cattle,baseline,0.6245,No,Suitable where travel time and access gaps are low.
+CL_NYAG_INT_CAT,NYAG,intermediate,cattle,cch,0.9245,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_NYAG_INT_CAT,NYAG,intermediate,cattle,uav,0.859,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_NYAG_INT_CAT,NYAG,intermediate,cattle,combined,1.0665,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_INT_POU,NYAG,intermediate,poultry,baseline,0.635,No,Suitable where travel time and access gaps are low.
+CL_NYAG_INT_POU,NYAG,intermediate,poultry,cch,0.9197,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_NYAG_INT_POU,NYAG,intermediate,poultry,uav,0.8523,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_NYAG_INT_POU,NYAG,intermediate,poultry,combined,1.0579,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_REM_CAT,NYAG,remote,cattle,baseline,0.4947,No,Suitable where travel time and access gaps are low.
+CL_NYAG_REM_CAT,NYAG,remote,cattle,cch,0.9834,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_NYAG_REM_CAT,NYAG,remote,cattle,uav,0.9415,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_NYAG_REM_CAT,NYAG,remote,cattle,combined,1.1726,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_REM_POU,NYAG,remote,poultry,baseline,0.4243,No,Suitable where travel time and access gaps are low.
+CL_NYAG_REM_POU,NYAG,remote,poultry,cch,1.0143,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_NYAG_REM_POU,NYAG,remote,poultry,uav,0.9844,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_NYAG_REM_POU,NYAG,remote,poultry,combined,1.2291,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_INT_POU,RUBA,intermediate,poultry,baseline,0.6294,No,Suitable where travel time and access gaps are low.
+CL_RUBA_INT_POU,RUBA,intermediate,poultry,cch,0.8616,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RUBA_INT_POU,RUBA,intermediate,poultry,uav,0.8468,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RUBA_INT_POU,RUBA,intermediate,poultry,combined,1.0018,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_NEA_POU,RUBA,near,poultry,baseline,0.6575,No,Suitable where travel time and access gaps are low.
+CL_RUBA_NEA_POU,RUBA,near,poultry,cch,0.8488,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RUBA_NEA_POU,RUBA,near,poultry,uav,0.8289,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RUBA_NEA_POU,RUBA,near,poultry,combined,0.9788,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_REM_CAT,RUBA,remote,cattle,baseline,0.5151,No,Suitable where travel time and access gaps are low.
+CL_RUBA_REM_CAT,RUBA,remote,cattle,cch,0.9136,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RUBA_REM_CAT,RUBA,remote,cattle,uav,0.9196,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RUBA_REM_CAT,RUBA,remote,cattle,combined,1.1014,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_REM_POU,RUBA,remote,poultry,baseline,0.4826,No,Suitable where travel time and access gaps are low.
+CL_RUBA_REM_POU,RUBA,remote,poultry,cch,0.927,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RUBA_REM_POU,RUBA,remote,poultry,uav,0.9381,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RUBA_REM_POU,RUBA,remote,poultry,combined,1.1317,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_INT_CAT,RWAM,intermediate,cattle,baseline,0.5673,No,Suitable where travel time and access gaps are low.
+CL_RWAM_INT_CAT,RWAM,intermediate,cattle,cch,0.9225,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RWAM_INT_CAT,RWAM,intermediate,cattle,uav,0.8954,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RWAM_INT_CAT,RWAM,intermediate,cattle,combined,1.0853,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_REM_CAT,RWAM,remote,cattle,baseline,0.4094,No,Suitable where travel time and access gaps are low.
+CL_RWAM_REM_CAT,RWAM,remote,cattle,cch,0.9942,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RWAM_REM_CAT,RWAM,remote,cattle,uav,0.9958,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RWAM_REM_CAT,RWAM,remote,cattle,combined,1.216,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_REM_PIG,RWAM,remote,pigs,baseline,0.5508,No,Suitable where travel time and access gaps are low.
+CL_RWAM_REM_PIG,RWAM,remote,pigs,cch,0.93,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RWAM_REM_PIG,RWAM,remote,pigs,uav,0.9059,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RWAM_REM_PIG,RWAM,remote,pigs,combined,1.0988,Yes,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_REM_POU,RWAM,remote,poultry,baseline,0.4386,No,Suitable where travel time and access gaps are low.
+CL_RWAM_REM_POU,RWAM,remote,poultry,cch,0.9794,No,Shared local storage can reduce last-mile cold-chain risk.
+CL_RWAM_REM_POU,RWAM,remote,poultry,uav,0.9746,No,Rapid delivery is useful for remote or time-sensitive clusters.
+CL_RWAM_REM_POU,RWAM,remote,poultry,combined,1.189,Yes,Combines local storage and rapid delivery for high-access-gap clusters.

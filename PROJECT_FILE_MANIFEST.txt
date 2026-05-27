@@ -1,0 +1,1 @@
+VetVacc V6 Live Monitoring Platform package. Includes real Rwanda data integration template, live dashboard and UAV module.

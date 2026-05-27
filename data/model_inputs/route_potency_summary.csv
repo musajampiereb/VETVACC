@@ -1,0 +1,2 @@
+route_id,origin_node_id,destination_cluster_id,mean_potency_retained,min_potency_retained,max_arrhenius_rate
+UNKNOWN,UNKNOWN,UNKNOWN,0.7639802980132451,0.373,0.00454948

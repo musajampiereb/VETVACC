@@ -1,0 +1,20 @@
+pilot_districts: [RWAM, NYAG, BUGE, MUSA, HUYE, RUBA]
+decision_unit: farm_cluster
+temperature:
+  arrhenius_enabled: true
+  gas_constant_j_mol_k: 8.314462618
+  default_reference_temperature_c: 5.0
+logistics:
+  remote_threshold_minutes: 90
+equity:
+  underserved_travel_minutes: 90
+  remote_equity_weight: 1.35
+uncertainty:
+  monte_carlo_iterations: 300
+  demand_cv: 0.25
+  outage_cv: 0.35
+  disruption_probability: 0.15
+costs:
+  baseline_cost_per_km_usd: 0.35
+  cch_fixed_monthly_usd: 450.0
+  uav_fixed_monthly_usd: 650.0

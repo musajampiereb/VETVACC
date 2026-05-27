@@ -1,0 +1,5 @@
+product_id,vaccine_name,target_species,storage_min_c,storage_max_c,doses_per_vial,baseline_monthly_demand,thermal_sensitivity_class
+RVF,Rift Valley Fever,Cattle,2,8,10,601,high
+FMD,Foot and Mouth Disease,Cattle,2,8,10,525,moderate
+NDV,Newcastle Disease,Poultry,2,8,10,1243,moderate
+SE,Swine Erysipelas,Pigs,2,8,50,358,high

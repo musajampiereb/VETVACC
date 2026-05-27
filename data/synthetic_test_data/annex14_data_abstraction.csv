@@ -1,0 +1,7 @@
+dataset_id,dataset_name,owner_source,geographic_level,variables_relevant,completeness,consistency,timeliness,linkage_method,planned_use,usefulness
+DS_RWAM,Rwamagana district livestock/campaign records,District/RAB,District,species; herd size; vaccination dates; stockouts; outages,Medium,Medium,Medium,Geographic matching,Validation; GIS mapping; cold-chain modelling,Moderately useful
+DS_NYAG,Nyagatare district livestock/campaign records,District/RAB,District,species; herd size; vaccination dates; stockouts; outages,Medium,Medium,Medium,Geographic matching,Validation; GIS mapping; cold-chain modelling,Moderately useful
+DS_BUGE,Bugesera district livestock/campaign records,District/RAB,District,species; herd size; vaccination dates; stockouts; outages,Medium,Medium,Medium,Geographic matching,Validation; GIS mapping; cold-chain modelling,Moderately useful
+DS_MUSA,Musanze district livestock/campaign records,District/RAB,District,species; herd size; vaccination dates; stockouts; outages,Medium,Medium,Medium,Geographic matching,Validation; GIS mapping; cold-chain modelling,Moderately useful
+DS_HUYE,Huye district livestock/campaign records,District/RAB,District,species; herd size; vaccination dates; stockouts; outages,Medium,Medium,Medium,Geographic matching,Validation; GIS mapping; cold-chain modelling,Moderately useful
+DS_RUBA,Rubavu district livestock/campaign records,District/RAB,District,species; herd size; vaccination dates; stockouts; outages,Medium,Medium,Medium,Geographic matching,Validation; GIS mapping; cold-chain modelling,Moderately useful

@@ -1,0 +1,4 @@
+check,passed
+no_negative_effective_doses,True
+all_scenarios_present,True
+unmet_demand_nonnegative,True

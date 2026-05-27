@@ -1,0 +1,15 @@
+name: vetvacc
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - pyyaml
+  - pytest
+  - jupyter
+  - plotly
+  - r-base
+  - pip
+  - pip:
+      - pyomo
+      - python-docx

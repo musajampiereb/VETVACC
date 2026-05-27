@@ -1,0 +1,7 @@
+district_id,intervention,mean_reliability,p05_reliability,p95_reliability
+BUGE,combined,0.9885138333333333,0.99,0.99
+HUYE,combined,0.9845085833333334,0.952285,0.99
+MUSA,combined,0.9874938333333334,0.97188,0.99
+NYAG,combined,0.9890182499999999,0.99,0.99
+RUBA,combined,0.983568,0.949175,0.99
+RWAM,combined,0.9898325833333333,0.99,0.99

@@ -1,0 +1,25 @@
+cluster_id,district_id,remoteness_class,dominant_species,intervention,monthly_demand_doses,expected_delivered_doses,effective_doses,potency_retained,timely_arrival_probability,administration_success_probability,mean_reliability_under_uncertainty,mean_travel_time_minutes,mean_distance_km,access_gap_score,equity_weight,priority_score,recommendation_reason
+CL_BUGE_INT_POU,BUGE,intermediate,poultry,combined,163.4,160.8,98.8,0.764,0.9144,0.88,0.9841,51.3,4.1,0.171,1.15,0.532,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_BUGE_REM_CAT,BUGE,remote,cattle,combined,45.2,44.7,13.8,0.764,0.45,0.9,0.99,423.5,29.0,0.63,1.35,1.5264,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_BUGE_REM_PIG,BUGE,remote,pigs,combined,14.3,14.2,4.4,0.764,0.45,0.9,0.99,887.0,35.5,0.85,1.35,1.7325,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_BUGE_REM_POU,BUGE,remote,poultry,combined,1154.4,1142.8,383.9,0.764,0.4997,0.88,0.99,300.2,19.6,0.439,1.35,1.2965,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_INT_CAT,HUYE,intermediate,cattle,combined,22.6,21.9,13.1,0.764,0.87,0.9,0.9681,78.0,6.3,0.051,1.15,0.5087,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_INT_POU,HUYE,intermediate,poultry,combined,55.0,54.4,32.5,0.764,0.8883,0.88,0.9899,67.0,5.4,0.339,1.15,0.6295,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_REM_CAT,HUYE,remote,cattle,combined,90.4,89.5,34.4,0.764,0.5583,0.9,0.99,265.0,19.7,0.476,1.35,1.2353,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_HUYE_REM_POU,HUYE,remote,poultry,combined,1146.2,1134.8,343.3,0.764,0.45,0.88,0.99,394.5,23.1,0.509,1.35,1.427,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_INT_POU,MUSA,intermediate,poultry,combined,49.9,49.2,29.9,0.764,0.9017,0.88,0.9877,59.0,2.4,0.162,1.15,0.5362,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_NEA_POU,MUSA,near,poultry,combined,51.7,50.8,31.6,0.764,0.925,0.88,0.9822,45.0,2.7,0.007,1.0,0.3919,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_REM_CAT,MUSA,remote,cattle,combined,90.3,89.4,41.4,0.764,0.6725,0.9,0.99,196.5,12.8,0.388,1.35,1.016,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_MUSA_REM_POU,MUSA,remote,poultry,combined,1152.7,1141.2,345.3,0.764,0.45,0.88,0.99,411.6,22.8,0.55,1.35,1.4658,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_INT_CAT,NYAG,intermediate,cattle,combined,22.6,22.4,13.2,0.764,0.8567,0.9,0.9884,86.0,6.9,0.21,1.15,0.5813,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_INT_POU,NYAG,intermediate,poultry,combined,51.2,50.6,30.1,0.764,0.885,0.88,0.9876,69.0,5.6,0.191,1.15,0.5648,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_REM_CAT,NYAG,remote,cattle,combined,158.2,156.6,53.7,0.764,0.499,0.9,0.99,300.6,17.5,0.446,1.35,1.289,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_NYAG_REM_POU,NYAG,remote,poultry,combined,987.5,977.7,295.8,0.764,0.45,0.88,0.99,435.9,24.4,0.574,1.35,1.4885,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_INT_POU,RUBA,intermediate,poultry,combined,50.3,49.2,28.1,0.764,0.85,0.88,0.9779,90.0,5.4,0.201,1.15,0.6094,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_NEA_POU,RUBA,near,poultry,combined,51.7,50.5,31.8,0.764,0.9367,0.88,0.9765,38.0,2.3,0.15,1.0,0.4428,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_REM_CAT,RUBA,remote,cattle,combined,90.4,89.5,27.7,0.764,0.45,0.9,0.9899,359.5,19.1,0.409,1.35,1.3196,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RUBA_REM_POU,RUBA,remote,poultry,combined,1142.6,1131.1,354.3,0.764,0.4658,0.88,0.99,320.5,19.2,0.468,1.35,1.3673,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_INT_CAT,RWAM,intermediate,cattle,combined,22.6,22.3,13.8,0.764,0.8967,0.9,0.9895,62.0,2.5,0.314,1.15,0.5892,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_REM_CAT,RWAM,remote,cattle,combined,158.1,156.5,48.4,0.764,0.45,0.9,0.99,440.1,25.4,0.601,1.35,1.4993,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_REM_PIG,RWAM,remote,pigs,combined,14.3,14.2,6.4,0.764,0.66,0.9,0.9898,204.0,16.4,0.344,1.35,0.9994,Combines local storage and rapid delivery for high-access-gap clusters.
+CL_RWAM_REM_POU,RWAM,remote,poultry,combined,1351.0,1337.5,404.6,0.764,0.45,0.88,0.99,375.8,20.7,0.548,1.35,1.4639,Combines local storage and rapid delivery for high-access-gap clusters.

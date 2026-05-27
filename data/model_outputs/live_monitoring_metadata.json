@@ -1,0 +1,11 @@
+{
+  "engine": "VetVacc V6 live monitoring",
+  "batches": 20,
+  "temperature_readings": 784,
+  "alerts": 34,
+  "outputs": [
+    "live_batch_potency_status.csv",
+    "live_facility_risk_summary.csv",
+    "live_alerts.csv"
+  ]
+}

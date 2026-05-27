@@ -1,0 +1,25 @@
+route_id,origin_node,destination_cluster,district_id,purpose,payload_type,weight_kg,requires_2_8c,current_ground_delivery_time_min,drone_delivery_time_min,time_saved_percent,poor_road_access,seasonal_barriers,long_distance,demand_frequency,accessibility_score,time_sensitivity_score,coldchain_vulnerability_score,demand_frequency_score,operational_feasibility_score,total_score,priority_class
+UAV_RWAM_1,N_RWAM_01,CL_RWAM_1,RWAM,Emergency replenishment,vaccine,2.5,Yes,162,71,56.2,No,No,No,Monthly,2,2,5,4,2,15,Medium
+UAV_RWAM_2,N_RWAM_01,CL_RWAM_2,RWAM,Outbreak response,vaccine,1.5,Yes,77,29,62.3,Yes,No,Yes,Occasional,1,5,1,1,3,11,Low
+UAV_RWAM_3,N_RWAM_01,CL_RWAM_3,RWAM,Mixed,vaccine,1.5,Yes,79,35,55.7,No,No,No,Daily,2,5,1,5,3,16,Medium
+UAV_RWAM_4,N_RWAM_01,CL_RWAM_4,RWAM,Mixed,vaccine,2.2,Yes,141,73,48.2,No,Yes,No,Daily,5,2,4,4,2,17,Medium
+UAV_NYAG_1,N_NYAG_01,CL_NYAG_1,NYAG,Outbreak response,vaccine,2.2,Yes,93,24,74.2,No,No,No,Occasional,2,4,2,4,1,13,Medium
+UAV_NYAG_2,N_NYAG_01,CL_NYAG_2,NYAG,Emergency replenishment,vaccine,1.7,Yes,232,87,62.5,No,Yes,Yes,Weekly,4,4,4,2,2,16,Medium
+UAV_NYAG_3,N_NYAG_01,CL_NYAG_3,NYAG,Mixed,vaccine,0.8,Yes,186,72,61.3,No,No,Yes,Weekly,2,5,3,1,5,16,Medium
+UAV_NYAG_4,N_NYAG_01,CL_NYAG_4,NYAG,Emergency replenishment,vaccine,0.9,Yes,100,36,64.0,No,Yes,No,Monthly,3,3,3,4,1,14,Medium
+UAV_BUGE_1,N_BUGE_01,CL_BUGE_1,BUGE,Mixed,vaccine,2.7,Yes,91,44,51.6,Yes,No,No,Weekly,5,3,4,5,1,18,Medium
+UAV_BUGE_2,N_BUGE_01,CL_BUGE_2,BUGE,Routine delivery,vaccine,2.9,Yes,176,45,74.4,Yes,No,Yes,Weekly,5,3,4,3,1,16,Medium
+UAV_BUGE_3,N_BUGE_01,CL_BUGE_3,BUGE,Outbreak response,vaccine,1.0,Yes,135,64,52.6,Yes,No,No,Daily,2,3,4,2,1,12,Low
+UAV_BUGE_4,N_BUGE_01,CL_BUGE_4,BUGE,Emergency replenishment,vaccine,1.1,Yes,151,44,70.9,Yes,No,No,Daily,3,3,4,1,1,12,Low
+UAV_MUSA_1,N_MUSA_01,CL_MUSA_1,MUSA,Outbreak response,vaccine,1.1,Yes,180,56,68.9,No,No,Yes,Occasional,5,3,3,3,4,18,Medium
+UAV_MUSA_2,N_MUSA_01,CL_MUSA_2,MUSA,Routine delivery,vaccine,2.2,Yes,223,77,65.5,No,No,No,Daily,2,1,5,4,1,13,Medium
+UAV_MUSA_3,N_MUSA_01,CL_MUSA_3,MUSA,Mixed,vaccine,2.6,Yes,236,105,55.5,No,No,Yes,Daily,5,1,4,1,3,14,Medium
+UAV_MUSA_4,N_MUSA_01,CL_MUSA_4,MUSA,Outbreak response,vaccine,2.2,Yes,101,39,61.4,No,Yes,Yes,Monthly,2,4,1,2,1,10,Low
+UAV_HUYE_1,N_HUYE_01,CL_HUYE_1,HUYE,Emergency replenishment,vaccine,2.9,Yes,150,37,75.3,No,Yes,Yes,Weekly,2,3,1,5,1,12,Low
+UAV_HUYE_2,N_HUYE_01,CL_HUYE_2,HUYE,Routine delivery,vaccine,2.0,Yes,112,39,65.2,No,No,Yes,Daily,1,1,1,4,4,11,Low
+UAV_HUYE_3,N_HUYE_01,CL_HUYE_3,HUYE,Routine delivery,vaccine,2.4,Yes,191,61,68.1,No,Yes,No,Daily,3,1,3,5,2,14,Medium
+UAV_HUYE_4,N_HUYE_01,CL_HUYE_4,HUYE,Routine delivery,vaccine,2.8,Yes,91,49,46.2,No,Yes,No,Occasional,1,4,3,1,2,11,Low
+UAV_RUBA_1,N_RUBA_01,CL_RUBA_1,RUBA,Routine delivery,vaccine,1.6,Yes,164,88,46.3,Yes,Yes,Yes,Daily,5,5,2,1,2,15,Medium
+UAV_RUBA_2,N_RUBA_01,CL_RUBA_2,RUBA,Outbreak response,vaccine,2.0,Yes,157,48,69.4,No,No,Yes,Daily,4,4,5,3,5,21,High
+UAV_RUBA_3,N_RUBA_01,CL_RUBA_3,RUBA,Emergency replenishment,vaccine,1.7,Yes,186,95,48.9,Yes,Yes,No,Monthly,1,4,2,1,2,10,Low
+UAV_RUBA_4,N_RUBA_01,CL_RUBA_4,RUBA,Routine delivery,vaccine,1.4,Yes,259,93,64.1,Yes,Yes,No,Occasional,4,2,1,3,1,11,Low

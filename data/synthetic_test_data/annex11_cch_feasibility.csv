@@ -1,0 +1,19 @@
+site_id,district_id,district,lat,lon,distance_to_livestock_km,distance_to_store_km,travel_time_to_farms_min,road_accessibility,mobile_network,grid_power,solar_feasible,secure_room,farms_within_5km,farms_within_10km,farms_within_20km,demand_pattern,infrastructure_score,accessibility_score,demand_score,governance_score,coldchain_score,total_score,feasibility_class
+CCH_RWAM_1,RWAM,Rwamagana,-1.988603,30.402669,7.2,18.6,58,Moderate,Strong,No,Yes,Yes,32,85,86,Routine,3,2,2,4,5,16,Medium
+CCH_RWAM_2,RWAM,Rwamagana,-1.917639,30.384197,2.2,23.2,41,Moderate,Moderate,No,Yes,No,29,84,187,Routine,5,5,2,2,2,16,Medium
+CCH_RWAM_3,RWAM,Rwamagana,-1.91514,30.423911,5.6,27.6,46,Moderate,Weak,No,Yes,Yes,7,54,155,Mixed,3,4,4,3,2,16,Medium
+CCH_NYAG_1,NYAG,Nyagatare,-1.328627,30.331167,4.4,13.9,96,Good,Strong,Yes,Yes,No,12,58,168,Routine,2,4,5,3,4,18,Medium
+CCH_NYAG_2,NYAG,Nyagatare,-1.345227,30.345096,2.4,12.5,109,Good,None,No,Yes,Yes,30,94,196,Seasonal campaigns,2,4,4,4,2,16,Medium
+CCH_NYAG_3,NYAG,Nyagatare,-1.298033,30.304763,4.6,21.6,120,Moderate,None,Yes,Yes,Yes,27,74,165,Routine,4,4,4,3,5,20,High
+CCH_BUGE_1,BUGE,Bugesera,-2.215246,30.086756,1.5,18.4,54,Poor,None,No,Yes,No,20,97,93,Seasonal campaigns,3,3,5,2,2,15,Medium
+CCH_BUGE_2,BUGE,Bugesera,-2.261069,30.142477,7.9,15.4,65,Moderate,Strong,No,Yes,No,25,31,102,Routine,5,5,5,3,4,22,High
+CCH_BUGE_3,BUGE,Bugesera,-2.174271,30.132175,9.3,19.1,17,Good,Moderate,Yes,Yes,No,30,46,122,Mixed,4,2,2,3,2,13,Medium
+CCH_MUSA_1,MUSA,Musanze,-1.543454,29.582891,8.0,32.2,17,Moderate,Strong,Yes,Yes,Yes,14,92,164,Mixed,4,2,4,5,5,20,High
+CCH_MUSA_2,MUSA,Musanze,-1.471798,29.633754,5.7,32.2,72,Good,Strong,No,Yes,No,25,41,60,Routine,2,3,3,4,3,15,Medium
+CCH_MUSA_3,MUSA,Musanze,-1.465756,29.601275,10.2,12.0,35,Poor,Strong,No,Yes,Yes,17,35,95,Outbreak-driven,5,4,4,5,4,22,High
+CCH_HUYE_1,HUYE,Huye,-2.621924,29.780451,8.8,9.7,40,Poor,None,Yes,Yes,No,23,84,186,Seasonal campaigns,3,3,5,4,2,17,Medium
+CCH_HUYE_2,HUYE,Huye,-2.637257,29.783356,10.4,31.2,108,Moderate,Moderate,Yes,Yes,No,26,91,176,Routine,3,3,2,3,2,13,Medium
+CCH_HUYE_3,HUYE,Huye,-2.622596,29.758017,6.1,14.6,112,Good,Moderate,Yes,Yes,No,34,73,196,Mixed,5,2,4,5,5,21,High
+CCH_RUBA_1,RUBA,Rubavu,-1.645007,29.250168,7.8,16.2,91,Poor,Strong,No,Yes,No,19,74,85,Outbreak-driven,2,2,2,2,4,12,Low
+CCH_RUBA_2,RUBA,Rubavu,-1.719731,29.269518,1.7,28.3,39,Poor,Moderate,No,Yes,No,18,81,173,Seasonal campaigns,2,5,4,3,2,16,Medium
+CCH_RUBA_3,RUBA,Rubavu,-1.698833,29.253585,11.6,27.1,54,Poor,Moderate,Yes,Yes,No,14,97,147,Outbreak-driven,3,3,2,2,3,13,Medium

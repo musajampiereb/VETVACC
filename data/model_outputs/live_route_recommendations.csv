@@ -1,0 +1,97 @@
+route_id,origin_node_id,origin_name,destination_cluster_id,route_type,distance_km,estimated_minutes,active_in_baseline,time_saved_minutes,reachable,reachability_class
+R-N007-CL001,N007,Rwamagana Veterinary Clinic 7,CL001,ground,6.26,31.7,1,,,
+UAV-ZIP-KAYONZA-CL001,ZIP-KAYONZA,Zipline Kayonza Station,CL001,uav,16.64,28.5,0,3.1,False,low_time_benefit
+R-N001-CL002,N001,Rwamagana District Store 1,CL002,ground,12.79,37.0,1,,,
+UAV-ZIP-KAYONZA-CL002,ZIP-KAYONZA,Zipline Kayonza Station,CL002,uav,15.4,27.7,0,9.2,False,low_time_benefit
+R-N003-CL003,N003,Rwamagana Agrovet 3,CL003,ground,17.26,93.9,1,,,
+UAV-ZIP-KAYONZA-CL003,ZIP-KAYONZA,Zipline Kayonza Station,CL003,uav,27.44,35.3,0,58.6,True,reachable
+R-N007-CL004,N007,Rwamagana Veterinary Clinic 7,CL004,ground,33.26,168.3,1,,,
+UAV-ZIP-KAYONZA-CL004,ZIP-KAYONZA,Zipline Kayonza Station,CL004,uav,37.35,41.6,0,126.7,True,reachable
+R-N003-CL005,N003,Rwamagana Agrovet 3,CL005,ground,10.22,55.6,1,,,
+UAV-ZIP-KAYONZA-CL005,ZIP-KAYONZA,Zipline Kayonza Station,CL005,uav,16.56,28.5,0,27.2,False,low_time_benefit
+R-N003-CL006,N003,Rwamagana Agrovet 3,CL006,ground,10.1,51.1,1,,,
+UAV-ZIP-KAYONZA-CL006,ZIP-KAYONZA,Zipline Kayonza Station,CL006,uav,22.5,32.2,0,18.9,False,low_time_benefit
+R-N001-CL007,N001,Rwamagana District Store 1,CL007,ground,0.65,3.5,1,,,
+UAV-ZIP-KAYONZA-CL007,ZIP-KAYONZA,Zipline Kayonza Station,CL007,uav,4.72,21.0,0,-17.4,False,low_time_benefit
+R-N001-CL008,N001,Rwamagana District Store 1,CL008,ground,18.1,67.7,1,,,
+UAV-ZIP-KAYONZA-CL008,ZIP-KAYONZA,Zipline Kayonza Station,CL008,uav,22.18,32.0,0,35.7,True,reachable
+R-N010-CL009,N010,Nyagatare Agrovet 10,CL009,ground,2.67,14.5,1,,,
+UAV-ZIP-KAYONZA-CL009,ZIP-KAYONZA,Zipline Kayonza Station,CL009,uav,64.86,59.0,0,-44.4,False,low_time_benefit
+R-N010-CL010,N010,Nyagatare Agrovet 10,CL010,ground,3.05,11.4,1,,,
+UAV-ZIP-KAYONZA-CL010,ZIP-KAYONZA,Zipline Kayonza Station,CL010,uav,64.15,58.5,0,-47.1,False,low_time_benefit
+R-N013-CL011,N013,Nyagatare Veterinary Clinic 13,CL011,ground,4.08,16.0,1,,,
+UAV-ZIP-KAYONZA-CL011,ZIP-KAYONZA,Zipline Kayonza Station,CL011,uav,75.43,65.6,0,-49.7,False,low_time_benefit
+R-N010-CL012,N010,Nyagatare Agrovet 10,CL012,ground,3.31,12.9,1,,,
+UAV-ZIP-KAYONZA-CL012,ZIP-KAYONZA,Zipline Kayonza Station,CL012,uav,68.29,61.1,0,-48.2,False,low_time_benefit
+R-N013-CL013,N013,Nyagatare Veterinary Clinic 13,CL013,ground,5.81,21.7,1,,,
+UAV-ZIP-KAYONZA-CL013,ZIP-KAYONZA,Zipline Kayonza Station,CL013,uav,68.91,61.5,0,-39.8,False,low_time_benefit
+R-N013-CL014,N013,Nyagatare Veterinary Clinic 13,CL014,ground,25.13,127.2,1,,,
+UAV-ZIP-KAYONZA-CL014,ZIP-KAYONZA,Zipline Kayonza Station,CL014,uav,58.69,55.1,0,72.1,True,reachable
+R-N010-CL015,N010,Nyagatare Agrovet 10,CL015,ground,4.76,17.8,1,,,
+UAV-ZIP-KAYONZA-CL015,ZIP-KAYONZA,Zipline Kayonza Station,CL015,uav,62.67,57.6,0,-39.8,False,low_time_benefit
+R-N013-CL016,N013,Nyagatare Veterinary Clinic 13,CL016,ground,15.98,109.0,1,,,
+UAV-ZIP-KAYONZA-CL016,ZIP-KAYONZA,Zipline Kayonza Station,CL016,uav,66.51,60.0,0,49.0,True,reachable
+R-N017-CL017,N017,Bugesera Agrovet 17,CL017,ground,8.17,23.6,1,,,
+UAV-ZIP-MUHANGA-CL017,ZIP-MUHANGA,Zipline Muhanga Station,CL017,uav,35.29,40.3,0,-16.7,False,low_time_benefit
+R-N000-CL018,N000,Central Veterinary Vaccine Store - Kigali,CL018,ground,8.6,45.3,1,,,
+UAV-ZIP-KAYONZA-CL018,ZIP-KAYONZA,Zipline Kayonza Station,CL018,uav,37.1,41.4,0,3.9,False,low_time_benefit
+R-N018-CL019,N018,Bugesera Agrovet 18,CL019,ground,4.01,15.7,1,,,
+UAV-ZIP-KAYONZA-CL019,ZIP-KAYONZA,Zipline Kayonza Station,CL019,uav,27.1,35.1,0,-19.5,False,low_time_benefit
+R-N020-CL020,N020,Bugesera Veterinary Clinic 20,CL020,ground,14.0,54.8,1,,,
+UAV-ZIP-MUHANGA-CL020,ZIP-MUHANGA,Zipline Muhanga Station,CL020,uav,58.96,55.2,0,-0.5,False,low_time_benefit
+R-N021-CL021,N021,Bugesera Veterinary Clinic 21,CL021,ground,5.77,22.6,1,,,
+UAV-ZIP-KAYONZA-CL021,ZIP-KAYONZA,Zipline Kayonza Station,CL021,uav,37.54,41.7,0,-19.1,False,low_time_benefit
+R-N020-CL022,N020,Bugesera Veterinary Clinic 20,CL022,ground,7.18,26.9,1,,,
+UAV-ZIP-MUHANGA-CL022,ZIP-MUHANGA,Zipline Muhanga Station,CL022,uav,54.34,52.3,0,-25.5,False,low_time_benefit
+R-N018-CL023,N018,Bugesera Agrovet 18,CL023,ground,2.52,9.8,1,,,
+UAV-ZIP-KAYONZA-CL023,ZIP-KAYONZA,Zipline Kayonza Station,CL023,uav,23.76,33.0,0,-23.2,False,low_time_benefit
+R-N000-CL024,N000,Central Veterinary Vaccine Store - Kigali,CL024,ground,20.41,79.8,1,,,
+UAV-ZIP-MUHANGA-CL024,ZIP-MUHANGA,Zipline Muhanga Station,CL024,uav,12.49,25.9,0,53.9,True,reachable
+R-N023-CL025,N023,Musanze Agrovet 23,CL025,ground,9.94,73.1,1,,,
+UAV-ZIP-MUHANGA-CL025,ZIP-MUHANGA,Zipline Muhanga Station,CL025,uav,54.85,52.6,0,20.5,False,low_time_benefit
+R-N027-CL026,N027,Musanze Veterinary Clinic 27,CL026,ground,12.57,124.7,1,,,
+UAV-ZIP-MUHANGA-CL026,ZIP-MUHANGA,Zipline Muhanga Station,CL026,uav,86.16,72.4,0,52.3,False,range_limited
+R-N023-CL027,N023,Musanze Agrovet 23,CL027,ground,10.18,75.0,1,,,
+UAV-ZIP-MUHANGA-CL027,ZIP-MUHANGA,Zipline Muhanga Station,CL027,uav,58.93,55.2,0,19.7,False,low_time_benefit
+R-N025-CL028,N025,Musanze Agrovet 25,CL028,ground,7.63,22.1,1,,,
+UAV-ZIP-MUHANGA-CL028,ZIP-MUHANGA,Zipline Muhanga Station,CL028,uav,40.84,43.8,0,-21.7,False,low_time_benefit
+R-N028-CL029,N028,Musanze Veterinary Clinic 28,CL029,ground,1.17,4.4,1,,,
+UAV-ZIP-MUHANGA-CL029,ZIP-MUHANGA,Zipline Muhanga Station,CL029,uav,48.68,48.7,0,-44.4,False,low_time_benefit
+R-N026-CL030,N026,Musanze Veterinary Clinic 26,CL030,ground,1.96,13.3,1,,,
+UAV-ZIP-MUHANGA-CL030,ZIP-MUHANGA,Zipline Muhanga Station,CL030,uav,64.31,58.6,0,-45.3,False,low_time_benefit
+R-N027-CL031,N027,Musanze Veterinary Clinic 27,CL031,ground,25.54,188.0,1,,,
+UAV-ZIP-MUHANGA-CL031,ZIP-MUHANGA,Zipline Muhanga Station,CL031,uav,77.24,66.8,0,121.2,True,reachable
+R-N027-CL032,N027,Musanze Veterinary Clinic 27,CL032,ground,6.47,47.6,1,,,
+UAV-ZIP-MUHANGA-CL032,ZIP-MUHANGA,Zipline Muhanga Station,CL032,uav,72.36,63.7,0,-16.1,False,low_time_benefit
+R-N035-CL033,N035,Huye Veterinary Clinic 35,CL033,ground,5.77,39.3,1,,,
+UAV-ZIP-MUHANGA-CL033,ZIP-MUHANGA,Zipline Muhanga Station,CL033,uav,63.55,58.1,0,-18.8,False,low_time_benefit
+R-N032-CL034,N032,Huye Agrovet 32,CL034,ground,29.32,148.4,1,,,
+UAV-ZIP-MUHANGA-CL034,ZIP-MUHANGA,Zipline Muhanga Station,CL034,uav,82.09,69.8,0,78.5,True,reachable
+R-N033-CL035,N033,Huye Veterinary Clinic 33,CL035,ground,3.71,25.3,1,,,
+UAV-ZIP-MUHANGA-CL035,ZIP-MUHANGA,Zipline Muhanga Station,CL035,uav,63.03,57.8,0,-32.5,False,low_time_benefit
+R-N030-CL036,N030,Huye Agrovet 30,CL036,ground,0.49,4.8,1,,,
+UAV-ZIP-MUHANGA-CL036,ZIP-MUHANGA,Zipline Muhanga Station,CL036,uav,66.36,59.9,0,-55.1,False,low_time_benefit
+R-N033-CL037,N033,Huye Veterinary Clinic 33,CL037,ground,10.52,53.3,1,,,
+UAV-ZIP-MUHANGA-CL037,ZIP-MUHANGA,Zipline Muhanga Station,CL037,uav,49.71,49.4,0,3.9,False,low_time_benefit
+R-N033-CL038,N033,Huye Veterinary Clinic 33,CL038,ground,19.55,98.9,1,,,
+UAV-ZIP-MUHANGA-CL038,ZIP-MUHANGA,Zipline Muhanga Station,CL038,uav,46.48,47.4,0,51.6,True,reachable
+R-N032-CL039,N032,Huye Agrovet 32,CL039,ground,3.25,16.4,1,,,
+UAV-ZIP-MUHANGA-CL039,ZIP-MUHANGA,Zipline Muhanga Station,CL039,uav,72.5,63.8,0,-47.4,False,low_time_benefit
+R-N032-CL040,N032,Huye Agrovet 32,CL040,ground,3.54,17.9,1,,,
+UAV-ZIP-MUHANGA-CL040,ZIP-MUHANGA,Zipline Muhanga Station,CL040,uav,72.92,64.1,0,-46.1,False,low_time_benefit
+R-N039-CL041,N039,Rubavu Agrovet 39,CL041,ground,26.7,104.4,1,,,
+UAV-ZIP-MUHANGA-CL041,ZIP-MUHANGA,Zipline Muhanga Station,CL041,uav,59.33,55.5,0,48.9,True,reachable
+R-N036-CL042,N036,Rubavu District Store 36,CL042,ground,4.54,17.7,1,,,
+UAV-ZIP-MUHANGA-CL042,ZIP-MUHANGA,Zipline Muhanga Station,CL042,uav,66.75,60.2,0,-42.4,False,low_time_benefit
+R-N039-CL043,N039,Rubavu Agrovet 39,CL043,ground,35.7,103.2,1,,,
+UAV-ZIP-MUHANGA-CL043,ZIP-MUHANGA,Zipline Muhanga Station,CL043,uav,51.58,50.6,0,52.6,True,reachable
+R-N036-CL044,N036,Rubavu District Store 36,CL044,ground,23.95,93.6,1,,,
+UAV-ZIP-MUHANGA-CL044,ZIP-MUHANGA,Zipline Muhanga Station,CL044,uav,94.49,77.7,0,15.9,False,range_limited
+R-N036-CL045,N036,Rubavu District Store 36,CL045,ground,14.59,42.2,1,,,
+UAV-ZIP-MUHANGA-CL045,ZIP-MUHANGA,Zipline Muhanga Station,CL045,uav,85.18,71.8,0,-29.6,False,range_limited
+R-N039-CL046,N039,Rubavu Agrovet 39,CL046,ground,12.41,46.4,1,,,
+UAV-ZIP-MUHANGA-CL046,ZIP-MUHANGA,Zipline Muhanga Station,CL046,uav,68.11,61.0,0,-14.6,False,low_time_benefit
+R-N036-CL047,N036,Rubavu District Store 36,CL047,ground,4.34,29.6,1,,,
+UAV-ZIP-MUHANGA-CL047,ZIP-MUHANGA,Zipline Muhanga Station,CL047,uav,73.88,64.7,0,-35.1,False,low_time_benefit
+R-N039-CL048,N039,Rubavu Agrovet 39,CL048,ground,17.37,87.9,1,,,
+UAV-ZIP-MUHANGA-CL048,ZIP-MUHANGA,Zipline Muhanga Station,CL048,uav,70.75,62.7,0,25.2,False,low_time_benefit

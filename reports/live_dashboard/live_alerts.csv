@@ -1,0 +1,35 @@
+alert_type,severity,entity_id,district,message,recommended_action
+batch_potency,medium,B00001,Bugesera,FMD_Cattle batch B00001 status: warning (95.1% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,medium,B00002,Huye,FMD_Cattle batch B00002 status: warning (85.1% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,medium,B00005,Rwamagana,FMD_Cattle batch B00005 status: warning (94.9% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,medium,B00006,Musanze,RVF_Cattle batch B00006 status: warning (94.6% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,medium,B00008,Nyagatare,RVF_Cattle batch B00008 status: warning (99.0% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,medium,B00010,Bugesera,RVF_Cattle batch B00010 status: warning (94.3% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,high,B00011,Rwamagana,ND_Poultry batch B00011 status: quarantine_review (94.1% retained),"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use."
+batch_potency,high,B00012,Nyagatare,ND_Poultry batch B00012 status: quarantine_review (87.4% retained),"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use."
+batch_potency,medium,B00013,Bugesera,ND_Poultry batch B00013 status: warning (88.7% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,high,B00015,Huye,ND_Poultry batch B00015 status: quarantine_review (88.6% retained),"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use."
+batch_potency,high,B00016,Nyagatare,SE_Pigs batch B00016 status: quarantine_review (69.2% retained),"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use."
+batch_potency,medium,B00017,Huye,SE_Pigs batch B00017 status: warning (93.3% retained),"Use first if approved, intensify monitoring, avoid further long transport."
+batch_potency,high,B00018,Huye,SE_Pigs batch B00018 status: quarantine_review (69.9% retained),"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use."
+batch_potency,high,B00019,Nyagatare,SE_Pigs batch B00019 status: quarantine_review (70.5% retained),"Hold batch, review temperature trace, verify VVM/label and decide discard or restricted use."
+disruption,low,DIS00008,Nyagatare,power_outage for 4h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00009,Nyagatare,power_outage for 23h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,low,DIS00010,Nyagatare,road_closure for 2h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,low,DIS00011,Nyagatare,road_closure for 11h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,high,DIS00012,Nyagatare,power_outage for 16h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,low,DIS00013,Bugesera,power_outage for 20h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,low,DIS00014,Bugesera,heavy_rain for 6h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00015,Bugesera,power_outage for 11h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,low,DIS00016,Bugesera,road_closure for 18h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00017,Musanze,road_closure for 3h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00018,Musanze,heavy_rain for 9h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,high,DIS00019,Musanze,power_outage for 4h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00020,Musanze,power_outage for 8h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00021,Huye,equipment_failure for 23h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,high,DIS00022,Huye,power_outage for 7h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,low,DIS00023,Huye,equipment_failure for 17h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,high,DIS00024,Huye,power_outage for 23h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,high,DIS00025,Rubavu,power_outage for 2h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00026,Rubavu,power_outage for 3h,Check affected routes/facilities and consider CCH/UAV contingency.
+disruption,medium,DIS00027,Rubavu,power_outage for 13h,Check affected routes/facilities and consider CCH/UAV contingency.

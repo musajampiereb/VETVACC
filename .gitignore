@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+vetvacc/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Outputs
+reports/live_dashboard/*.html
+data/live_monitoring/
+
+# VSCode
+.vscode/
+
+# Environment
+.env.venv/
+__pycache__/
+*.pyc
+.DS_Store

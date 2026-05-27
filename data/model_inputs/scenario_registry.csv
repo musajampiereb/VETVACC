@@ -1,0 +1,5 @@
+scenario_id,description,cch_enabled,uav_enabled,effective_dose_multiplier
+baseline,Current system,0,0,1.0
+cch,Community cooling hubs,1,0,1.18
+uav,Drone-supported delivery,0,1,1.12
+combined,CCH plus UAV,1,1,1.35

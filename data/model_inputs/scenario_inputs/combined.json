@@ -1,0 +1,7 @@
+{
+  "scenario_id": "combined",
+  "description": "CCH plus UAV",
+  "cch_enabled": 1,
+  "uav_enabled": 1,
+  "effective_dose_multiplier": 1.35
+}

@@ -1,0 +1,5 @@
+scenario_id,total_effective_doses,total_cost_usd,mean_equity,cost_per_effective_dose
+baseline,4881,2793.29,0.332,0.572
+cch,6338,57035.29,0.332,8.999
+combined,7662,84263.20999999999,0.332,10.998
+uav,5810,29954.55,0.332,5.156

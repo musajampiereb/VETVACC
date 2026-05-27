@@ -1,0 +1,176 @@
+respondent_id,study_id,district_id,respondent_category,sex,age_group,eligible,final_status,interview_mode,language
+R_F_RWAM_001,S_F_RWAM_001,RWAM,Farmer,Prefer not to say,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_002,S_F_RWAM_002,RWAM,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_003,S_F_RWAM_003,RWAM,Farmer,Prefer not to say,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_004,S_F_RWAM_004,RWAM,Farmer,Female,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_005,S_F_RWAM_005,RWAM,Farmer,Male,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_006,S_F_RWAM_006,RWAM,Farmer,Prefer not to say,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_007,S_F_RWAM_007,RWAM,Farmer,Prefer not to say,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_008,S_F_RWAM_008,RWAM,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_009,S_F_RWAM_009,RWAM,Farmer,Male,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_010,S_F_RWAM_010,RWAM,Farmer,Male,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_011,S_F_RWAM_011,RWAM,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_012,S_F_RWAM_012,RWAM,Farmer,Prefer not to say,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_013,S_F_RWAM_013,RWAM,Farmer,Female,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_014,S_F_RWAM_014,RWAM,Farmer,Male,25-34,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_015,S_F_RWAM_015,RWAM,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_016,S_F_RWAM_016,RWAM,Farmer,Male,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_017,S_F_RWAM_017,RWAM,Farmer,Prefer not to say,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_018,S_F_RWAM_018,RWAM,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_019,S_F_RWAM_019,RWAM,Farmer,Male,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_020,S_F_RWAM_020,RWAM,Farmer,Female,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_021,S_F_RWAM_021,RWAM,Farmer,Female,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_022,S_F_RWAM_022,RWAM,Farmer,Prefer not to say,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_023,S_F_RWAM_023,RWAM,Farmer,Female,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_024,S_F_RWAM_024,RWAM,Farmer,Female,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_025,S_F_RWAM_025,RWAM,Farmer,Female,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_026,S_F_RWAM_026,RWAM,Farmer,Prefer not to say,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_027,S_F_RWAM_027,RWAM,Farmer,Prefer not to say,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_028,S_F_RWAM_028,RWAM,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_029,S_F_RWAM_029,RWAM,Farmer,Prefer not to say,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_030,S_F_RWAM_030,RWAM,Farmer,Female,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_031,S_F_RWAM_031,RWAM,Farmer,Female,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_032,S_F_RWAM_032,RWAM,Farmer,Male,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_RWAM_033,S_F_RWAM_033,RWAM,Farmer,Prefer not to say,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_RWAM_034,S_F_RWAM_034,RWAM,Farmer,Prefer not to say,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_RWAM_035,S_F_RWAM_035,RWAM,Farmer,Female,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_001,S_F_NYAG_001,NYAG,Farmer,Female,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_002,S_F_NYAG_002,NYAG,Farmer,Prefer not to say,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_003,S_F_NYAG_003,NYAG,Farmer,Prefer not to say,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_004,S_F_NYAG_004,NYAG,Farmer,Male,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_005,S_F_NYAG_005,NYAG,Farmer,Prefer not to say,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_NYAG_006,S_F_NYAG_006,NYAG,Farmer,Prefer not to say,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_007,S_F_NYAG_007,NYAG,Farmer,Female,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_008,S_F_NYAG_008,NYAG,Farmer,Female,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_NYAG_009,S_F_NYAG_009,NYAG,Farmer,Male,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_010,S_F_NYAG_010,NYAG,Farmer,Female,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_011,S_F_NYAG_011,NYAG,Farmer,Prefer not to say,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_012,S_F_NYAG_012,NYAG,Farmer,Female,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_013,S_F_NYAG_013,NYAG,Farmer,Prefer not to say,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_NYAG_014,S_F_NYAG_014,NYAG,Farmer,Female,25-34,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_015,S_F_NYAG_015,NYAG,Farmer,Male,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_NYAG_016,S_F_NYAG_016,NYAG,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_NYAG_017,S_F_NYAG_017,NYAG,Farmer,Female,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_NYAG_018,S_F_NYAG_018,NYAG,Farmer,Female,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_019,S_F_NYAG_019,NYAG,Farmer,Male,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_020,S_F_NYAG_020,NYAG,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_021,S_F_NYAG_021,NYAG,Farmer,Female,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_022,S_F_NYAG_022,NYAG,Farmer,Female,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_NYAG_023,S_F_NYAG_023,NYAG,Farmer,Prefer not to say,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_024,S_F_NYAG_024,NYAG,Farmer,Female,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_025,S_F_NYAG_025,NYAG,Farmer,Female,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_026,S_F_NYAG_026,NYAG,Farmer,Female,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_NYAG_027,S_F_NYAG_027,NYAG,Farmer,Male,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_NYAG_028,S_F_NYAG_028,NYAG,Farmer,Prefer not to say,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_BUGE_001,S_F_BUGE_001,BUGE,Farmer,Prefer not to say,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_BUGE_002,S_F_BUGE_002,BUGE,Farmer,Male,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_003,S_F_BUGE_003,BUGE,Farmer,Female,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_BUGE_004,S_F_BUGE_004,BUGE,Farmer,Prefer not to say,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_005,S_F_BUGE_005,BUGE,Farmer,Male,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_006,S_F_BUGE_006,BUGE,Farmer,Male,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_007,S_F_BUGE_007,BUGE,Farmer,Male,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_008,S_F_BUGE_008,BUGE,Farmer,Prefer not to say,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_009,S_F_BUGE_009,BUGE,Farmer,Male,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_010,S_F_BUGE_010,BUGE,Farmer,Female,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_011,S_F_BUGE_011,BUGE,Farmer,Male,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_012,S_F_BUGE_012,BUGE,Farmer,Prefer not to say,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_013,S_F_BUGE_013,BUGE,Farmer,Prefer not to say,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_014,S_F_BUGE_014,BUGE,Farmer,Female,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_BUGE_015,S_F_BUGE_015,BUGE,Farmer,Female,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_BUGE_016,S_F_BUGE_016,BUGE,Farmer,Female,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_017,S_F_BUGE_017,BUGE,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_018,S_F_BUGE_018,BUGE,Farmer,Female,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_019,S_F_BUGE_019,BUGE,Farmer,Female,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_020,S_F_BUGE_020,BUGE,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_021,S_F_BUGE_021,BUGE,Farmer,Male,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_022,S_F_BUGE_022,BUGE,Farmer,Male,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_023,S_F_BUGE_023,BUGE,Farmer,Male,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_BUGE_024,S_F_BUGE_024,BUGE,Farmer,Male,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_BUGE_025,S_F_BUGE_025,BUGE,Farmer,Male,25-34,Yes,Completed,Telephone,Kinyarwanda
+R_F_BUGE_026,S_F_BUGE_026,BUGE,Farmer,Male,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_027,S_F_BUGE_027,BUGE,Farmer,Prefer not to say,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_BUGE_028,S_F_BUGE_028,BUGE,Farmer,Male,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_001,S_F_MUSA_001,MUSA,Farmer,Male,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_002,S_F_MUSA_002,MUSA,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_003,S_F_MUSA_003,MUSA,Farmer,Prefer not to say,25-34,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_004,S_F_MUSA_004,MUSA,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_005,S_F_MUSA_005,MUSA,Farmer,Female,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_MUSA_006,S_F_MUSA_006,MUSA,Farmer,Male,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_MUSA_007,S_F_MUSA_007,MUSA,Farmer,Female,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_008,S_F_MUSA_008,MUSA,Farmer,Male,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_009,S_F_MUSA_009,MUSA,Farmer,Female,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_010,S_F_MUSA_010,MUSA,Farmer,Prefer not to say,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_011,S_F_MUSA_011,MUSA,Farmer,Prefer not to say,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_MUSA_012,S_F_MUSA_012,MUSA,Farmer,Female,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_MUSA_013,S_F_MUSA_013,MUSA,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_014,S_F_MUSA_014,MUSA,Farmer,Female,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_015,S_F_MUSA_015,MUSA,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_MUSA_016,S_F_MUSA_016,MUSA,Farmer,Male,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_017,S_F_MUSA_017,MUSA,Farmer,Prefer not to say,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_018,S_F_MUSA_018,MUSA,Farmer,Prefer not to say,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_019,S_F_MUSA_019,MUSA,Farmer,Male,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_020,S_F_MUSA_020,MUSA,Farmer,Female,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_021,S_F_MUSA_021,MUSA,Farmer,Prefer not to say,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_022,S_F_MUSA_022,MUSA,Farmer,Female,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_MUSA_023,S_F_MUSA_023,MUSA,Farmer,Male,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_024,S_F_MUSA_024,MUSA,Farmer,Female,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_MUSA_025,S_F_MUSA_025,MUSA,Farmer,Male,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_026,S_F_MUSA_026,MUSA,Farmer,Female,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_MUSA_027,S_F_MUSA_027,MUSA,Farmer,Male,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_MUSA_028,S_F_MUSA_028,MUSA,Farmer,Male,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_001,S_F_HUYE_001,HUYE,Farmer,Prefer not to say,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_002,S_F_HUYE_002,HUYE,Farmer,Female,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_003,S_F_HUYE_003,HUYE,Farmer,Male,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_004,S_F_HUYE_004,HUYE,Farmer,Female,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_005,S_F_HUYE_005,HUYE,Farmer,Prefer not to say,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_HUYE_006,S_F_HUYE_006,HUYE,Farmer,Female,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_007,S_F_HUYE_007,HUYE,Farmer,Male,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_008,S_F_HUYE_008,HUYE,Farmer,Female,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_HUYE_009,S_F_HUYE_009,HUYE,Farmer,Female,25-34,Yes,Completed,Telephone,Kinyarwanda
+R_F_HUYE_010,S_F_HUYE_010,HUYE,Farmer,Prefer not to say,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_011,S_F_HUYE_011,HUYE,Farmer,Male,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_012,S_F_HUYE_012,HUYE,Farmer,Female,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_HUYE_013,S_F_HUYE_013,HUYE,Farmer,Female,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_014,S_F_HUYE_014,HUYE,Farmer,Prefer not to say,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_015,S_F_HUYE_015,HUYE,Farmer,Prefer not to say,18-24,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_016,S_F_HUYE_016,HUYE,Farmer,Prefer not to say,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_017,S_F_HUYE_017,HUYE,Farmer,Male,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_HUYE_018,S_F_HUYE_018,HUYE,Farmer,Prefer not to say,35-44,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_019,S_F_HUYE_019,HUYE,Farmer,Female,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_020,S_F_HUYE_020,HUYE,Farmer,Prefer not to say,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_021,S_F_HUYE_021,HUYE,Farmer,Prefer not to say,45-54,Yes,Completed,Telephone,Kinyarwanda
+R_F_HUYE_022,S_F_HUYE_022,HUYE,Farmer,Male,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_023,S_F_HUYE_023,HUYE,Farmer,Male,18-24,Yes,Completed,In-person,Kinyarwanda
+R_F_HUYE_024,S_F_HUYE_024,HUYE,Farmer,Male,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_025,S_F_HUYE_025,HUYE,Farmer,Prefer not to say,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_026,S_F_HUYE_026,HUYE,Farmer,Male,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_027,S_F_HUYE_027,HUYE,Farmer,Prefer not to say,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_HUYE_028,S_F_HUYE_028,HUYE,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_001,S_F_RUBA_001,RUBA,Farmer,Female,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_RUBA_002,S_F_RUBA_002,RUBA,Farmer,Female,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_003,S_F_RUBA_003,RUBA,Farmer,Prefer not to say,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_004,S_F_RUBA_004,RUBA,Farmer,Male,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_005,S_F_RUBA_005,RUBA,Farmer,Female,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_006,S_F_RUBA_006,RUBA,Farmer,Male,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_007,S_F_RUBA_007,RUBA,Farmer,Female,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_008,S_F_RUBA_008,RUBA,Farmer,Female,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_009,S_F_RUBA_009,RUBA,Farmer,Prefer not to say,25-34,Yes,Completed,Telephone,Kinyarwanda
+R_F_RUBA_010,S_F_RUBA_010,RUBA,Farmer,Male,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_011,S_F_RUBA_011,RUBA,Farmer,Male,55+,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_012,S_F_RUBA_012,RUBA,Farmer,Female,25-34,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_013,S_F_RUBA_013,RUBA,Farmer,Male,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_014,S_F_RUBA_014,RUBA,Farmer,Prefer not to say,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_015,S_F_RUBA_015,RUBA,Farmer,Female,55+,Yes,Completed,Telephone,Kinyarwanda
+R_F_RUBA_016,S_F_RUBA_016,RUBA,Farmer,Prefer not to say,35-44,Yes,Completed,Telephone,Kinyarwanda
+R_F_RUBA_017,S_F_RUBA_017,RUBA,Farmer,Prefer not to say,25-34,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_018,S_F_RUBA_018,RUBA,Farmer,Female,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_019,S_F_RUBA_019,RUBA,Farmer,Male,35-44,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_020,S_F_RUBA_020,RUBA,Farmer,Prefer not to say,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_RUBA_021,S_F_RUBA_021,RUBA,Farmer,Female,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_022,S_F_RUBA_022,RUBA,Farmer,Male,45-54,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_023,S_F_RUBA_023,RUBA,Farmer,Female,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_024,S_F_RUBA_024,RUBA,Farmer,Prefer not to say,18-24,Yes,Completed,Telephone,Kinyarwanda
+R_F_RUBA_025,S_F_RUBA_025,RUBA,Farmer,Male,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_026,S_F_RUBA_026,RUBA,Farmer,Female,45-54,Yes,Completed,Mixed,Kinyarwanda
+R_F_RUBA_027,S_F_RUBA_027,RUBA,Farmer,Prefer not to say,55+,Yes,Completed,In-person,Kinyarwanda
+R_F_RUBA_028,S_F_RUBA_028,RUBA,Farmer,Prefer not to say,35-44,Yes,Completed,Mixed,Kinyarwanda

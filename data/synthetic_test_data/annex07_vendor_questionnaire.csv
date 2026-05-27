@@ -1,0 +1,43 @@
+study_id,node_id,district_id,operating_years,clients_per_month,delivery_frequency,transport_mode,reject_bad_temperature,coldchain_equipment,all_units_functional,storage_capacity,outage_frequency,monitoring_type,temperature_records_available,staff_trained,stockouts,deliver_to_farms,max_delivery_distance,cch_help,drone_help
+S_N_RWAM_01,N_RWAM_01,RWAM,1-3 years,20-50,On demand,Truck,Yes,Freezer,Some not functional,Medium,Daily,Manual,Yes,No,Yes,Yes,>20 km,Yes,No
+S_N_RWAM_02,N_RWAM_02,RWAM,>10 years,<20,Irregular,Public transport,No,None,None functional,Large,Rare,Continuous,No,No,No,No,5-20 km,No,Yes
+S_N_RWAM_03,N_RWAM_03,RWAM,<1 year,<20,Weekly,Motorcycle,Yes,Refrigerator,None functional,Small,Rare,Continuous,Yes,No,Yes,Yes,>20 km,Yes,No
+S_N_RWAM_04,N_RWAM_04,RWAM,1-3 years,>100,Weekly,Car,No,None,All functional,Small,Daily,Rare,Yes,Yes,Yes,Yes,>20 km,Not sure,No
+S_N_RWAM_05,N_RWAM_05,RWAM,4-10 years,50-100,On demand,Motorcycle,Yes,Cold room,Some not functional,Large,Rare,None,No,Yes,Yes,Yes,5-20 km,Not sure,Yes
+S_N_RWAM_06,N_RWAM_06,RWAM,4-10 years,<20,On demand,Motorcycle,Yes,Refrigerator,None functional,Unknown,Occasional,Manual,Yes,Yes,Yes,No,>20 km,Yes,No
+S_N_RWAM_07,N_RWAM_07,RWAM,<1 year,20-50,Irregular,Car,Yes,Refrigerator,None functional,Medium,Frequent,Continuous,Yes,No,Yes,No,<5 km,Not sure,No
+S_N_NYAG_01,N_NYAG_01,NYAG,4-10 years,>100,On demand,Car,Yes,None,None functional,Small,Occasional,None,Yes,No,No,No,<5 km,Not sure,Yes
+S_N_NYAG_02,N_NYAG_02,NYAG,4-10 years,>100,Weekly,Motorcycle,Yes,Refrigerator,None functional,Medium,Occasional,Continuous,No,Yes,Yes,Yes,>20 km,No,Not sure
+S_N_NYAG_03,N_NYAG_03,NYAG,>10 years,50-100,Monthly,Public transport,Yes,Refrigerator,None functional,Large,Frequent,Manual,No,Yes,Yes,Yes,5-20 km,Yes,Yes
+S_N_NYAG_04,N_NYAG_04,NYAG,1-3 years,50-100,On demand,Car,Yes,Freezer,None functional,Small,Daily,Continuous,Yes,No,Yes,No,>20 km,No,No
+S_N_NYAG_05,N_NYAG_05,NYAG,4-10 years,>100,Weekly,Motorcycle,No,Refrigerator,None functional,Large,Rare,Rare,No,No,Yes,Yes,>20 km,No,Not sure
+S_N_NYAG_06,N_NYAG_06,NYAG,>10 years,50-100,Weekly,Motorcycle,No,Refrigerator,Some not functional,Unknown,Daily,Continuous,No,No,No,No,>20 km,Not sure,Yes
+S_N_NYAG_07,N_NYAG_07,NYAG,<1 year,50-100,Monthly,Motorcycle,Yes,Refrigerator,All functional,Large,Daily,Rare,No,No,No,No,5-20 km,Not sure,Yes
+S_N_BUGE_01,N_BUGE_01,BUGE,1-3 years,>100,Irregular,Truck,Yes,Refrigerator,All functional,Small,Frequent,Rare,Yes,No,No,Yes,>20 km,No,Yes
+S_N_BUGE_02,N_BUGE_02,BUGE,<1 year,>100,Monthly,Public transport,No,Freezer,All functional,Large,Rare,Manual,Yes,No,Yes,Yes,<5 km,Not sure,No
+S_N_BUGE_03,N_BUGE_03,BUGE,>10 years,>100,On demand,Truck,Yes,None,None functional,Unknown,Daily,Manual,Yes,Yes,Yes,No,5-20 km,Not sure,No
+S_N_BUGE_04,N_BUGE_04,BUGE,<1 year,<20,Monthly,Truck,No,Freezer,None functional,Unknown,Rare,Rare,No,Yes,No,Yes,<5 km,Yes,No
+S_N_BUGE_05,N_BUGE_05,BUGE,>10 years,50-100,Weekly,Truck,No,Refrigerator,None functional,Small,Occasional,Manual,Yes,Yes,No,No,>20 km,No,No
+S_N_BUGE_06,N_BUGE_06,BUGE,<1 year,>100,Irregular,Truck,No,None,All functional,Unknown,Frequent,Manual,No,Yes,Yes,Yes,<5 km,Not sure,Yes
+S_N_BUGE_07,N_BUGE_07,BUGE,4-10 years,<20,Weekly,Motorcycle,Yes,Refrigerator,None functional,Medium,Occasional,Rare,Yes,Yes,Yes,No,>20 km,No,No
+S_N_MUSA_01,N_MUSA_01,MUSA,4-10 years,>100,On demand,Car,Yes,Cold room,Some not functional,Small,Frequent,Continuous,No,Yes,Yes,No,5-20 km,Not sure,No
+S_N_MUSA_02,N_MUSA_02,MUSA,>10 years,>100,Weekly,Motorcycle,Yes,Cold room,Some not functional,Unknown,Rare,Manual,Yes,No,Yes,No,<5 km,Not sure,No
+S_N_MUSA_03,N_MUSA_03,MUSA,<1 year,<20,Weekly,Motorcycle,No,Refrigerator,None functional,Small,Occasional,None,No,Yes,No,Yes,<5 km,Not sure,Not sure
+S_N_MUSA_04,N_MUSA_04,MUSA,1-3 years,50-100,Monthly,Public transport,No,None,All functional,Large,Daily,None,Yes,No,No,No,>20 km,Yes,Not sure
+S_N_MUSA_05,N_MUSA_05,MUSA,>10 years,50-100,Weekly,Car,Yes,Refrigerator,All functional,Large,Rare,Continuous,No,Yes,No,Yes,<5 km,Not sure,No
+S_N_MUSA_06,N_MUSA_06,MUSA,4-10 years,50-100,On demand,Car,No,None,None functional,Small,Occasional,Rare,No,Yes,No,No,<5 km,Not sure,Not sure
+S_N_MUSA_07,N_MUSA_07,MUSA,1-3 years,>100,Monthly,Public transport,No,Refrigerator,None functional,Unknown,Rare,Manual,No,No,Yes,Yes,<5 km,Not sure,Not sure
+S_N_HUYE_01,N_HUYE_01,HUYE,<1 year,20-50,Monthly,Truck,Yes,Freezer,All functional,Large,Frequent,Manual,Yes,No,Yes,Yes,<5 km,No,Not sure
+S_N_HUYE_02,N_HUYE_02,HUYE,1-3 years,<20,Monthly,Car,No,Freezer,Some not functional,Unknown,Frequent,Continuous,No,No,Yes,No,>20 km,No,No
+S_N_HUYE_03,N_HUYE_03,HUYE,>10 years,50-100,Irregular,Motorcycle,Yes,Freezer,Some not functional,Medium,Occasional,None,No,No,Yes,No,<5 km,No,No
+S_N_HUYE_04,N_HUYE_04,HUYE,4-10 years,<20,Weekly,Car,Yes,Refrigerator,None functional,Medium,Daily,Rare,No,No,Yes,No,<5 km,Not sure,Not sure
+S_N_HUYE_05,N_HUYE_05,HUYE,<1 year,50-100,Monthly,Motorcycle,Yes,Refrigerator,None functional,Unknown,Daily,None,Yes,Yes,Yes,Yes,5-20 km,No,Not sure
+S_N_HUYE_06,N_HUYE_06,HUYE,4-10 years,>100,Monthly,Public transport,No,Refrigerator,None functional,Large,Rare,Continuous,Yes,Yes,No,Yes,5-20 km,No,Not sure
+S_N_HUYE_07,N_HUYE_07,HUYE,4-10 years,<20,Irregular,Motorcycle,Yes,Cold room,Some not functional,Large,Frequent,None,No,No,No,No,5-20 km,Yes,No
+S_N_RUBA_01,N_RUBA_01,RUBA,>10 years,<20,Monthly,Motorcycle,No,Refrigerator,All functional,Medium,Frequent,Manual,Yes,No,Yes,Yes,>20 km,Not sure,Yes
+S_N_RUBA_02,N_RUBA_02,RUBA,<1 year,>100,Irregular,Car,Yes,Refrigerator,All functional,Large,Frequent,Continuous,Yes,No,Yes,No,5-20 km,Yes,Yes
+S_N_RUBA_03,N_RUBA_03,RUBA,>10 years,<20,On demand,Truck,Yes,Refrigerator,Some not functional,Unknown,Rare,Continuous,No,No,Yes,Yes,5-20 km,Not sure,Not sure
+S_N_RUBA_04,N_RUBA_04,RUBA,<1 year,>100,Irregular,Truck,No,None,None functional,Small,Rare,Continuous,No,Yes,Yes,No,<5 km,Yes,No
+S_N_RUBA_05,N_RUBA_05,RUBA,4-10 years,50-100,On demand,Truck,Yes,Refrigerator,All functional,Medium,Rare,Manual,Yes,Yes,Yes,Yes,<5 km,No,Not sure
+S_N_RUBA_06,N_RUBA_06,RUBA,4-10 years,<20,Weekly,Public transport,No,Refrigerator,Some not functional,Large,Rare,None,No,No,No,Yes,>20 km,Yes,Not sure
+S_N_RUBA_07,N_RUBA_07,RUBA,>10 years,50-100,On demand,Car,Yes,Refrigerator,Some not functional,Small,Daily,Manual,Yes,Yes,Yes,No,<5 km,No,No

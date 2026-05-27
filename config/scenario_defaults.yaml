@@ -1,0 +1,5 @@
+scenarios:
+  baseline: {cch_enabled: false, uav_enabled: false}
+  cch: {cch_enabled: true, uav_enabled: false}
+  uav: {cch_enabled: false, uav_enabled: true}
+  combined: {cch_enabled: true, uav_enabled: true}

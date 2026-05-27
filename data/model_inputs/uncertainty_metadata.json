@@ -1,0 +1,9 @@
+{
+  "iterations": 300,
+  "drivers": [
+    "demand",
+    "outages",
+    "disruptions"
+  ],
+  "seed": 42
+}

@@ -1,0 +1,6 @@
+cost_item,unit_cost_usd
+cch_setup,12000
+cch_monthly_ops,450
+uav_route_setup,3500
+uav_delivery,38
+ground_delivery_km,0.75

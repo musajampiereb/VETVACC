@@ -1,0 +1,8 @@
+{
+  "scenarios": [
+    "baseline",
+    "cch",
+    "uav",
+    "combined"
+  ]
+}

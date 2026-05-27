@@ -1,0 +1,9 @@
+{
+  "engine": "VetVacc V6 recommendation engine",
+  "recommendations": 48,
+  "cch_sites": 8,
+  "routes": 96,
+  "uav_stations": "fixed Zipline stations only: Kayonza and Muhanga, approximate coordinates",
+  "uav_reachable_clusters": 11,
+  "purpose": "Operational intervention recommendation for baseline/CCH/UAV/combined"
+}

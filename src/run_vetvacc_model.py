@@ -1,0 +1,3 @@
+from src.engines.run_adapted_model import main
+if __name__ == "__main__":
+    main()

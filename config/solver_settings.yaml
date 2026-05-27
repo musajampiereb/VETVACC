@@ -1,0 +1,4 @@
+solver: glpk
+fallback_solver: appsi_highs
+time_limit_seconds: 120
+mip_gap: 0.02

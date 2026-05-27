@@ -1,0 +1,9 @@
+cch_site_id,cluster_id,district,lat,lon,farms_in_cluster,dominant_species,remoteness,road_quality,priority_score,recommended_intervention,uav_possible,best_zipline_station
+CCH-001,CL016,Nyagatare,-1.38392853263867,30.170142135321814,32,Cattle,accessible_rural,poor,76.83,combined_CCH_UAV,True,Zipline Kayonza Station
+CCH-002,CL026,Musanze,-1.2348026934233958,29.716027774055455,13,Pigs,remote,poor,71.88,combined_CCH_UAV,False,Zipline Muhanga Station
+CCH-003,CL027,Musanze,-1.5260637512808677,29.552468511017725,34,Poultry,remote,moderate,71.93,CCH,False,Zipline Muhanga Station
+CCH-004,CL033,Huye,-2.572347599142402,29.861042429570933,44,Cattle,accessible_rural,poor,71.01,CCH,False,Zipline Muhanga Station
+CCH-005,CL036,Huye,-2.599359569118703,29.697618772875725,22,Cattle,remote,poor,55.9,CCH,False,Zipline Muhanga Station
+CCH-006,CL038,Huye,-2.4065301206236844,29.8986597657082,33,Mixed,accessible_rural,moderate,70.75,combined_CCH_UAV,True,Zipline Muhanga Station
+CCH-007,CL041,Rubavu,-1.5482992132102775,29.502320836282117,28,Mixed,peri_urban,moderate,68.36,combined_CCH_UAV,True,Zipline Muhanga Station
+CCH-008,CL043,Rubavu,-1.576835642734714,29.60168182988404,31,Pigs,peri_urban,good,70.15,combined_CCH_UAV,True,Zipline Muhanga Station
