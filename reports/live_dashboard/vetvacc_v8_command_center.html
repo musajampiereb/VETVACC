@@ -1,0 +1,944 @@
+
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>VetVacc V8 Command Center</title>
+<style>
+:root {
+  --bg:#071826;
+  --panel:#0d273a;
+  --panel2:#123149;
+  --text:#f5fbff;
+  --muted:#9fb6c8;
+  --line:#25475e;
+  --accent:#4aa8ff;
+  --green:#25c94a;
+  --orange:#ff9900;
+  --purple:#b55cff;
+  --red:#ff4545;
+}
+* { box-sizing:border-box; min-width:0; }
+html, body {
+  margin:0; width:100%; max-width:100%; overflow-x:hidden;
+  font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif;
+  background:var(--bg); color:var(--text);
+}
+.layout {
+  display:grid;
+  grid-template-columns:minmax(190px,230px) minmax(0,1fr);
+  min-height:100vh; width:100%; max-width:100vw;
+}
+aside {
+  background:#061320; border-right:1px solid var(--line);
+  padding:16px 12px; position:sticky; top:0;
+  height:100vh; overflow-y:auto;
+}
+.logo { font-weight:850; font-size:21px; margin-bottom:18px; }
+.nav a {
+  display:block; color:var(--text); text-decoration:none;
+  padding:10px 10px; border-radius:9px; margin:4px 0; font-size:14px;
+}
+.nav a:hover,.nav a.active { background:#123f64; }
+main { padding:0; max-width:100%; overflow-x:hidden; }
+header {
+  padding:14px 18px; border-bottom:1px solid var(--line);
+  background:#071b2a; display:flex; justify-content:space-between;
+  align-items:center; gap:12px; flex-wrap:wrap;
+}
+h1 { margin:0; font-size:clamp(20px,2.1vw,29px); line-height:1.15; }
+.subtitle { color:var(--muted); margin-top:5px; font-size:clamp(12px,1.2vw,15px); }
+.live { background:var(--green); color:white; padding:8px 13px; border-radius:999px; font-weight:800; white-space:nowrap; }
+section { padding:14px 16px; max-width:100%; overflow-x:hidden; }
+.grid { display:grid; gap:12px; width:100%; max-width:100%; }
+.kpis { grid-template-columns:repeat(auto-fit,minmax(135px,1fr)); }
+.two { grid-template-columns:minmax(0,1.6fr) minmax(320px,.7fr); }
+.three { grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+.card {
+  background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line); border-radius:12px; padding:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.23);
+  max-width:100%; overflow:hidden;
+}
+.kpi { font-size:clamp(23px,2.4vw,31px); font-weight:850; }
+.label { color:var(--muted); font-size:13px; margin-top:5px; }
+iframe { width:100%; height:720px; border:0; border-radius:10px; background:white; }
+.table-wrap { overflow-x:auto; max-width:100%; }
+.table { border-collapse:collapse; width:100%; min-width:720px; font-size:12px; }
+.table th,.table td { border-bottom:1px solid var(--line); padding:7px; text-align:left; white-space:nowrap; }
+.table th { color:#d6e9f8; background:#0b2133; }
+.note { color:var(--muted); line-height:1.45; }
+.badge { display:inline-block; padding:5px 8px; border-radius:999px; background:#0b2133; border:1px solid var(--line); margin:4px; font-size:13px; }
+.bar-row { margin:10px 0; }
+.bar-label { font-size:13px; color:#d6e9f8; margin-bottom:4px; }
+.bar-bg { height:10px; background:#061320; border-radius:999px; overflow:hidden; border:1px solid var(--line); }
+.bar-fill { height:100%; background:linear-gradient(90deg,var(--accent),var(--green)); }
+.legend-dot { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:6px; }
+.export a { color:#9bd3ff; display:block; margin:6px 0; text-decoration:none; }
+.export a:hover { text-decoration:underline; }
+@media (max-width:1200px) { .two { grid-template-columns:1fr; } .layout { grid-template-columns:200px minmax(0,1fr); } }
+@media (max-width:760px) {
+  .layout { display:block; }
+  aside { position:relative; height:auto; }
+  .nav { display:grid; grid-template-columns:repeat(2,1fr); gap:4px; }
+  section { padding:10px; }
+  header { padding:12px; }
+  .card { padding:10px; }
+  iframe { height:600px; }
+}
+</style>
+</head>
+
+<body>
+<div class="layout">
+<aside>
+  <div class="logo">💉 VetVacc V8</div>
+  <div class="nav">
+    <a class="active" href="#overview">Overview</a>
+    <a href="#map">Operations Map</a>
+    <a href="#interventions">Interventions</a>
+    <a href="#uav">UAV Coverage</a>
+    <a href="#cch">CCH Optimization</a>
+    <a href="#potency">Potency</a>
+    <a href="#alerts">Alerts</a>
+    <a href="#exports">Data & Exports</a>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <strong>Fixed UAV stations</strong>
+    <p class="note">Kayonza and Muhanga Zipline stations are modelled using approximate coordinates. Replace with exact GPS when available.</p>
+  </div>
+</aside>
+
+<main>
+<header>
+  <div>
+    <h1>VetVacc V8 Command Center</h1>
+    <div class="subtitle">Live Monitoring • Farm Clusters • CCH Optimization • Zipline UAV Reachability • Potency & Alerts</div>
+  </div>
+  <div><span class="live">LIVE</span></div>
+</header>
+
+<section id="overview">
+  <div class="grid kpis">
+    <div class="card"><div class="kpi">480</div><div class="label">Specific farm points</div></div>
+    <div class="card"><div class="kpi">20</div><div class="label">Service clusters</div></div>
+    <div class="card"><div class="kpi">20</div><div class="label">UAV-reachable clusters</div></div>
+    <div class="card"><div class="kpi">6</div><div class="label">Optimal CCH sites</div></div>
+    <div class="card"><div class="kpi">13090</div><div class="label">Effective doses remaining</div></div>
+    <div class="card"><div class="kpi">8</div><div class="label">Active alerts</div></div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="grid two">
+    <div class="card">
+      <iframe src="vetvacc_v8_operations_map.html"></iframe>
+    </div>
+    <div class="card">
+      <h2>Map guide</h2>
+      <p class="note">This keeps the improved V7 Leaflet map and restores the V6.1 command-center structure.</p>
+      <p><span class="legend-dot" style="background:#333"></span>Farms</p>
+      <p><span class="legend-dot" style="background:gray"></span>Baseline clusters</p>
+      <p><span class="legend-dot" style="background:blue"></span>CCH clusters</p>
+      <p><span class="legend-dot" style="background:green"></span>UAV clusters</p>
+      <p><span class="legend-dot" style="background:red"></span>Combined CCH + UAV</p>
+      <p><span class="legend-dot" style="background:orange"></span>Selected CCH sites and cluster-to-CCH assignment lines</p>
+      <p><span class="legend-dot" style="background:purple"></span>Zipline stations and UAV reachability routes</p>
+    </div>
+  </div>
+</section>
+
+<section id="interventions">
+  <div class="grid three">
+    <div class="card">
+      <h2>Intervention recommendations</h2>
+      
+        <div class="bar-row">
+          <div class="bar-label">Baseline: 7</div>
+          <div class="bar-bg"><div class="bar-fill" style="width:35.0%"></div></div>
+        </div>
+        
+        <div class="bar-row">
+          <div class="bar-label">UAV: 7</div>
+          <div class="bar-bg"><div class="bar-fill" style="width:35.0%"></div></div>
+        </div>
+        
+        <div class="bar-row">
+          <div class="bar-label">Combined: 6</div>
+          <div class="bar-bg"><div class="bar-fill" style="width:30.0%"></div></div>
+        </div>
+        
+    </div>
+    <div class="card">
+      <h2>High-priority clusters</h2>
+      <div class="kpi">5</div>
+      <p class="note">Clusters in the top 25% of priority score.</p>
+    </div>
+    <div class="card">
+      <h2>Decision logic</h2>
+      <p class="note">The model recommends baseline, CCH, UAV, or combined delivery using demand, remoteness, outage risk, CCH selection, agrovet presence, and Zipline reachability.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cch">
+  <div class="grid two">
+    <div class="card">
+      <h2>Optimal CCH sites</h2>
+      <div class="table-wrap"><table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster_id</th>
+      <th>latitude</th>
+      <th>longitude</th>
+      <th>farms</th>
+      <th>demand</th>
+      <th>avg_travel_time</th>
+      <th>avg_remoteness</th>
+      <th>avg_outage_risk</th>
+      <th>agrovet_present</th>
+      <th>cch_priority</th>
+      <th>open_cost</th>
+      <th>benefit</th>
+      <th>score</th>
+      <th>selected_cch</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>7</td>
+      <td>-1.570466</td>
+      <td>29.358765</td>
+      <td>22</td>
+      <td>8510</td>
+      <td>83.500000</td>
+      <td>0.480640</td>
+      <td>0.338548</td>
+      <td>1</td>
+      <td>3631.573932</td>
+      <td>60</td>
+      <td>4346.074790</td>
+      <td>72.434580</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>-1.651367</td>
+      <td>30.305330</td>
+      <td>37</td>
+      <td>12777</td>
+      <td>132.837838</td>
+      <td>0.600730</td>
+      <td>0.784323</td>
+      <td>0</td>
+      <td>5357.209432</td>
+      <td>100</td>
+      <td>6439.980515</td>
+      <td>64.399805</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>-2.093050</td>
+      <td>30.204468</td>
+      <td>21</td>
+      <td>7364</td>
+      <td>142.666667</td>
+      <td>0.559579</td>
+      <td>0.410784</td>
+      <td>1</td>
+      <td>3175.010292</td>
+      <td>60</td>
+      <td>3778.760585</td>
+      <td>62.979343</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>-1.544615</td>
+      <td>29.395747</td>
+      <td>28</td>
+      <td>11167</td>
+      <td>82.035714</td>
+      <td>0.815966</td>
+      <td>0.518069</td>
+      <td>0</td>
+      <td>4668.321040</td>
+      <td>100</td>
+      <td>5634.271039</td>
+      <td>56.342710</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>-1.520603</td>
+      <td>29.460745</td>
+      <td>28</td>
+      <td>10682</td>
+      <td>105.714286</td>
+      <td>0.311063</td>
+      <td>0.244889</td>
+      <td>0</td>
+      <td>4438.148697</td>
+      <td>100</td>
+      <td>5362.013624</td>
+      <td>53.620136</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>-1.917327</td>
+      <td>30.178876</td>
+      <td>27</td>
+      <td>10613</td>
+      <td>42.111111</td>
+      <td>0.614889</td>
+      <td>0.217762</td>
+      <td>0</td>
+      <td>4419.654934</td>
+      <td>100</td>
+      <td>5338.717234</td>
+      <td>53.387172</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="card">
+      <h2>Top priority clusters</h2>
+      <div class="table-wrap"><table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster_id</th>
+      <th>recommended_intervention</th>
+      <th>farms</th>
+      <th>demand</th>
+      <th>avg_remoteness</th>
+      <th>avg_outage_risk</th>
+      <th>agrovet_present</th>
+      <th>priority_score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>19</td>
+      <td>Combined</td>
+      <td>37</td>
+      <td>12777</td>
+      <td>0.600730</td>
+      <td>0.784323</td>
+      <td>0</td>
+      <td>5162.280515</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Combined</td>
+      <td>28</td>
+      <td>11167</td>
+      <td>0.815966</td>
+      <td>0.518069</td>
+      <td>0</td>
+      <td>4517.571039</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Combined</td>
+      <td>28</td>
+      <td>10682</td>
+      <td>0.311063</td>
+      <td>0.244889</td>
+      <td>0</td>
+      <td>4293.813624</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Combined</td>
+      <td>27</td>
+      <td>10613</td>
+      <td>0.614889</td>
+      <td>0.217762</td>
+      <td>0</td>
+      <td>4277.417234</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Baseline</td>
+      <td>31</td>
+      <td>9730</td>
+      <td>0.291724</td>
+      <td>0.510262</td>
+      <td>0</td>
+      <td>3921.528151</td>
+    </tr>
+    <tr>
+      <td>0</td>
+      <td>UAV</td>
+      <td>23</td>
+      <td>8835</td>
+      <td>0.642827</td>
+      <td>0.765716</td>
+      <td>0</td>
+      <td>3586.513168</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Combined</td>
+      <td>22</td>
+      <td>8510</td>
+      <td>0.480640</td>
+      <td>0.338548</td>
+      <td>1</td>
+      <td>3435.074790</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Baseline</td>
+      <td>22</td>
+      <td>7516</td>
+      <td>0.239695</td>
+      <td>0.275187</td>
+      <td>0</td>
+      <td>3025.619344</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>Combined</td>
+      <td>21</td>
+      <td>7364</td>
+      <td>0.559579</td>
+      <td>0.410784</td>
+      <td>1</td>
+      <td>2982.360585</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>UAV</td>
+      <td>34</td>
+      <td>7068</td>
+      <td>0.767692</td>
+      <td>0.265392</td>
+      <td>0</td>
+      <td>2867.196404</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+  </div>
+</section>
+
+<section id="uav">
+  <div class="grid two">
+    <div class="card">
+      <h2>UAV reachability</h2>
+      <div class="table-wrap"><table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster_id</th>
+      <th>latitude</th>
+      <th>longitude</th>
+      <th>farms</th>
+      <th>demand</th>
+      <th>avg_travel_time</th>
+      <th>avg_remoteness</th>
+      <th>avg_outage_risk</th>
+      <th>agrovet_present</th>
+      <th>cch_priority</th>
+      <th>dist_kayonza_km</th>
+      <th>dist_muhanga_km</th>
+      <th>nearest_station</th>
+      <th>nearest_distance_km</th>
+      <th>uav_reachable</th>
+      <th>uav_priority</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>19</td>
+      <td>-1.651367</td>
+      <td>30.305330</td>
+      <td>37</td>
+      <td>12777</td>
+      <td>132.837838</td>
+      <td>0.600730</td>
+      <td>0.784323</td>
+      <td>0</td>
+      <td>5357.209432</td>
+      <td>34.864982</td>
+      <td>77.101834</td>
+      <td>Kayonza</td>
+      <td>34.864982</td>
+      <td>1</td>
+      <td>3884.580515</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>-1.544615</td>
+      <td>29.395747</td>
+      <td>28</td>
+      <td>11167</td>
+      <td>82.035714</td>
+      <td>0.815966</td>
+      <td>0.518069</td>
+      <td>0</td>
+      <td>4668.321040</td>
+      <td>130.401646</td>
+      <td>71.992509</td>
+      <td>Muhanga</td>
+      <td>71.992509</td>
+      <td>1</td>
+      <td>3400.871039</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>-1.520603</td>
+      <td>29.460745</td>
+      <td>28</td>
+      <td>10682</td>
+      <td>105.714286</td>
+      <td>0.311063</td>
+      <td>0.244889</td>
+      <td>0</td>
+      <td>4438.148697</td>
+      <td>124.329439</td>
+      <td>70.535547</td>
+      <td>Muhanga</td>
+      <td>70.535547</td>
+      <td>1</td>
+      <td>3225.613624</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>-1.917327</td>
+      <td>30.178876</td>
+      <td>27</td>
+      <td>10613</td>
+      <td>42.111111</td>
+      <td>0.614889</td>
+      <td>0.217762</td>
+      <td>0</td>
+      <td>4419.654934</td>
+      <td>38.136959</td>
+      <td>49.939525</td>
+      <td>Kayonza</td>
+      <td>38.136959</td>
+      <td>1</td>
+      <td>3216.117234</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>-1.414116</td>
+      <td>30.215016</td>
+      <td>31</td>
+      <td>9730</td>
+      <td>50.903226</td>
+      <td>0.291724</td>
+      <td>0.510262</td>
+      <td>0</td>
+      <td>4081.996705</td>
+      <td>61.909271</td>
+      <td>89.665177</td>
+      <td>Kayonza</td>
+      <td>61.909271</td>
+      <td>1</td>
+      <td>2948.528151</td>
+    </tr>
+    <tr>
+      <td>0</td>
+      <td>-2.435811</td>
+      <td>29.767392</td>
+      <td>23</td>
+      <td>8835</td>
+      <td>57.956522</td>
+      <td>0.642827</td>
+      <td>0.765716</td>
+      <td>0</td>
+      <td>3711.770023</td>
+      <td>103.985843</td>
+      <td>39.572917</td>
+      <td>Muhanga</td>
+      <td>39.572917</td>
+      <td>1</td>
+      <td>2703.013168</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>-1.570466</td>
+      <td>29.358765</td>
+      <td>22</td>
+      <td>8510</td>
+      <td>83.500000</td>
+      <td>0.480640</td>
+      <td>0.338548</td>
+      <td>1</td>
+      <td>3631.573932</td>
+      <td>133.575262</td>
+      <td>72.101164</td>
+      <td>Muhanga</td>
+      <td>72.101164</td>
+      <td>1</td>
+      <td>2584.074790</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>-2.031425</td>
+      <td>30.208012</td>
+      <td>22</td>
+      <td>7516</td>
+      <td>142.409091</td>
+      <td>0.239695</td>
+      <td>0.275187</td>
+      <td>0</td>
+      <td>3139.392229</td>
+      <td>38.543536</td>
+      <td>50.076748</td>
+      <td>Kayonza</td>
+      <td>38.543536</td>
+      <td>1</td>
+      <td>2274.019344</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>-2.093050</td>
+      <td>30.204468</td>
+      <td>21</td>
+      <td>7364</td>
+      <td>142.666667</td>
+      <td>0.559579</td>
+      <td>0.410784</td>
+      <td>1</td>
+      <td>3175.010292</td>
+      <td>42.317093</td>
+      <td>49.411149</td>
+      <td>Kayonza</td>
+      <td>42.317093</td>
+      <td>1</td>
+      <td>2245.960585</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>-1.527181</td>
+      <td>30.140957</td>
+      <td>34</td>
+      <td>7068</td>
+      <td>126.294118</td>
+      <td>0.767692</td>
+      <td>0.265392</td>
+      <td>0</td>
+      <td>3046.200284</td>
+      <td>57.567141</td>
+      <td>74.640881</td>
+      <td>Kayonza</td>
+      <td>57.567141</td>
+      <td>1</td>
+      <td>2160.396404</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>-2.054568</td>
+      <td>30.266992</td>
+      <td>16</td>
+      <td>5691</td>
+      <td>45.312500</td>
+      <td>0.386441</td>
+      <td>0.667042</td>
+      <td>1</td>
+      <td>2482.403736</td>
+      <td>34.166308</td>
+      <td>56.409141</td>
+      <td>Kayonza</td>
+      <td>34.166308</td>
+      <td>1</td>
+      <td>1746.104116</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>-1.558170</td>
+      <td>29.407025</td>
+      <td>29</td>
+      <td>5150</td>
+      <td>47.551724</td>
+      <td>0.506410</td>
+      <td>0.608514</td>
+      <td>0</td>
+      <td>2254.661078</td>
+      <td>128.773617</td>
+      <td>70.041505</td>
+      <td>Muhanga</td>
+      <td>70.041505</td>
+      <td>1</td>
+      <td>1586.554405</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="card">
+      <h2>Zipline operations</h2>
+      <p class="badge">Kayonza station</p>
+      <p class="badge">Muhanga station</p>
+      <p class="note">UAV lines can be toggled in the map layer control. The model assigns clusters to the nearest feasible station.</p>
+    </div>
+  </div>
+</section>
+
+<section id="potency">
+  <div class="grid two">
+    <div class="card">
+      <h2>Batch potency status</h2>
+      <div class="table-wrap"><table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>batch_id</th>
+      <th>facility_id</th>
+      <th>scenario</th>
+      <th>doses_shipped</th>
+      <th>days_in_chain</th>
+      <th>avg_temp_c</th>
+      <th>max_temp_c</th>
+      <th>retained_potency</th>
+      <th>availability_factor</th>
+      <th>effective_doses_remaining</th>
+      <th>doses_lost_equivalent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>B001</td>
+      <td>F006</td>
+      <td>UAV</td>
+      <td>256</td>
+      <td>2</td>
+      <td>5.23</td>
+      <td>9.82</td>
+      <td>0.9921</td>
+      <td>0.9500</td>
+      <td>241</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>B002</td>
+      <td>F002</td>
+      <td>UAV</td>
+      <td>1152</td>
+      <td>10</td>
+      <td>5.17</td>
+      <td>9.26</td>
+      <td>0.9614</td>
+      <td>0.9500</td>
+      <td>1052</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>B003</td>
+      <td>F009</td>
+      <td>UAV</td>
+      <td>412</td>
+      <td>6</td>
+      <td>5.23</td>
+      <td>9.69</td>
+      <td>0.8300</td>
+      <td>0.9500</td>
+      <td>325</td>
+      <td>87</td>
+    </tr>
+    <tr>
+      <td>B004</td>
+      <td>F009</td>
+      <td>UAV</td>
+      <td>918</td>
+      <td>7</td>
+      <td>5.24</td>
+      <td>10.18</td>
+      <td>0.9727</td>
+      <td>0.9500</td>
+      <td>848</td>
+      <td>70</td>
+    </tr>
+    <tr>
+      <td>B005</td>
+      <td>F006</td>
+      <td>UAV</td>
+      <td>544</td>
+      <td>1</td>
+      <td>5.32</td>
+      <td>8.03</td>
+      <td>0.9960</td>
+      <td>0.9500</td>
+      <td>515</td>
+      <td>29</td>
+    </tr>
+    <tr>
+      <td>B006</td>
+      <td>F004</td>
+      <td>Combined</td>
+      <td>352</td>
+      <td>8</td>
+      <td>5.07</td>
+      <td>9.25</td>
+      <td>0.9693</td>
+      <td>0.9215</td>
+      <td>314</td>
+      <td>38</td>
+    </tr>
+    <tr>
+      <td>B007</td>
+      <td>F008</td>
+      <td>Combined</td>
+      <td>670</td>
+      <td>1</td>
+      <td>4.90</td>
+      <td>9.00</td>
+      <td>0.9961</td>
+      <td>0.9215</td>
+      <td>615</td>
+      <td>55</td>
+    </tr>
+    <tr>
+      <td>B008</td>
+      <td>F009</td>
+      <td>CCH</td>
+      <td>1097</td>
+      <td>9</td>
+      <td>5.29</td>
+      <td>8.95</td>
+      <td>0.9649</td>
+      <td>0.9500</td>
+      <td>1006</td>
+      <td>91</td>
+    </tr>
+    <tr>
+      <td>B009</td>
+      <td>F009</td>
+      <td>Combined</td>
+      <td>268</td>
+      <td>9</td>
+      <td>4.97</td>
+      <td>8.30</td>
+      <td>0.9658</td>
+      <td>0.9500</td>
+      <td>246</td>
+      <td>22</td>
+    </tr>
+    <tr>
+      <td>B010</td>
+      <td>F009</td>
+      <td>UAV</td>
+      <td>909</td>
+      <td>6</td>
+      <td>5.24</td>
+      <td>8.92</td>
+      <td>0.9766</td>
+      <td>0.8930</td>
+      <td>793</td>
+      <td>116</td>
+    </tr>
+    <tr>
+      <td>B011</td>
+      <td>F009</td>
+      <td>CCH</td>
+      <td>898</td>
+      <td>1</td>
+      <td>4.84</td>
+      <td>7.06</td>
+      <td>0.9962</td>
+      <td>0.9500</td>
+      <td>850</td>
+      <td>48</td>
+    </tr>
+    <tr>
+      <td>B012</td>
+      <td>F008</td>
+      <td>CCH</td>
+      <td>592</td>
+      <td>5</td>
+      <td>5.04</td>
+      <td>9.07</td>
+      <td>0.9807</td>
+      <td>0.9215</td>
+      <td>535</td>
+      <td>57</td>
+    </tr>
+  </tbody>
+</table></div>
+    </div>
+    <div class="card">
+      <h2>Facility risk summary</h2>
+      <div class="table-wrap"><p class='note'>No data available.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="alerts">
+  <div class="card">
+    <h2>Live alerts</h2>
+    <div class="table-wrap"><table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>batch_id</th>
+      <th>severity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>B012</td>
+      <td>high</td>
+    </tr>
+    <tr>
+      <td>B006</td>
+      <td>high</td>
+    </tr>
+    <tr>
+      <td>B010</td>
+      <td>high</td>
+    </tr>
+    <tr>
+      <td>B001</td>
+      <td>medium</td>
+    </tr>
+    <tr>
+      <td>B007</td>
+      <td>high</td>
+    </tr>
+    <tr>
+      <td>B013</td>
+      <td>medium</td>
+    </tr>
+    <tr>
+      <td>B017</td>
+      <td>medium</td>
+    </tr>
+    <tr>
+      <td>B010</td>
+      <td>high</td>
+    </tr>
+  </tbody>
+</table></div>
+  </div>
+</section>
+
+<section id="exports">
+  <div class="grid three">
+    <div class="card export">
+      <h2>Model outputs</h2>
+      <a href="../../data/model_outputs/farms_clustered_v7.csv">Download farms clustered V7</a>
+      <a href="../../data/model_outputs/clusters_v7.csv">Download clusters V7</a>
+      <a href="../../data/model_outputs/intervention_recommendations_v7.csv">Download intervention recommendations</a>
+      <a href="../../data/model_outputs/optimal_cch_sites_v7.csv">Download optimal CCH sites</a>
+      <a href="../../data/model_outputs/uav_reachability_v7.csv">Download UAV reachability</a>
+    </div>
+    <div class="card export">
+      <h2>Live monitoring data</h2>
+      <a href="../../data/live_monitoring/live_alerts.csv">Download live alerts</a>
+      <a href="../../data/live_monitoring/live_batch_potency_status.csv">Download batch potency status</a>
+      <a href="../../data/live_monitoring/live_facility_risk_summary.csv">Download facility risk summary</a>
+    </div>
+    <div class="card">
+      <h2>Next upgrade</h2>
+      <p class="note">Recommended next module: Arrhenius potency engine using vaccine-specific stability parameters, time-temperature logs, and effective-dose calculation.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+</body>
+</html>
