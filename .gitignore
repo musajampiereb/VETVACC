@@ -1,30 +1,185 @@
-# Python
-__pycache__/
-*.pyc
+# =========================================================
+# VETVACC .gitignore
+# =========================================================
 
-# Virtual environments
+# ---------------------------------------------------------
+# PYTHON
+# ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ---------------------------------------------------------
+# VIRTUAL ENVIRONMENTS
+# ---------------------------------------------------------
 venv/
 .venv/
 vetvacc/
+ENV/
+env/
 
-# macOS
-.DS_Store
+# ---------------------------------------------------------
+# ENVIRONMENT VARIABLES / SECRETS
+# ---------------------------------------------------------
+.env
+.env.*
+*.env
 
-# Jupyter
+# API keys / credentials
+secrets.json
+credentials.json
+token.json
+
+# ---------------------------------------------------------
+# JUPYTER
+# ---------------------------------------------------------
 .ipynb_checkpoints/
 
-# Logs
-*.log
-
-# Outputs
-reports/live_dashboard/*.html
-data/live_monitoring/
-
-# VSCode
+# ---------------------------------------------------------
+# VS CODE / IDE
+# ---------------------------------------------------------
 .vscode/
+.idea/
+*.swp
+*.swo
 
-# Environment
-.env.venv/
-__pycache__/
-*.pyc
+# ---------------------------------------------------------
+# macOS
+# ---------------------------------------------------------
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# ---------------------------------------------------------
+# LOGS
+# ---------------------------------------------------------
+*.log
+logs/
+*.out
+
+# ---------------------------------------------------------
+# TEMP FILES
+# ---------------------------------------------------------
+tmp/
+temp/
+*.tmp
+
+# ---------------------------------------------------------
+# CACHE
+# ---------------------------------------------------------
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ---------------------------------------------------------
+# DATA OUTPUTS (large/generated)
+# ---------------------------------------------------------
+data/live_monitoring/
+data/runtime/
+data/tmp/
+data/cache/
+
+# Ignore generated model outputs if desired
+# Uncomment below if outputs become too large
+# data/model_outputs/
+
+# ---------------------------------------------------------
+# GENERATED DASHBOARDS
+# ---------------------------------------------------------
+reports/live_dashboard/*.html
+
+# EXCEPT key dashboards for demo/showcase
+!reports/live_dashboard/vetvacc_v8_command_center.html
+!reports/live_dashboard/vetvacc_v18_hybrid_map.html
+!reports/live_dashboard/vetvacc_v19_command_center.html
+
+# ---------------------------------------------------------
+# GENERATED FIGURES / EXPORTS
+# ---------------------------------------------------------
+reports/figures/
+exports/
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Keep screenshots if needed
+!docs/screenshots/
+
+# ---------------------------------------------------------
+# TEST ARTIFACTS
+# ---------------------------------------------------------
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ---------------------------------------------------------
+# DATABASES
+# ---------------------------------------------------------
+*.sqlite
+*.db
+
+# ---------------------------------------------------------
+# GEO / GIS TEMP FILES
+# ---------------------------------------------------------
+*.shp.xml
+*.qpj
+
+# ---------------------------------------------------------
+# SYSTEM FILES
+# ---------------------------------------------------------
+Thumbs.db
+
+# ---------------------------------------------------------
+# OPTIONAL LARGE FILES
+# ---------------------------------------------------------
+*.zip
+*.tar.gz
+*.fastq
+*.bam
+*.sam
+
+# ---------------------------------------------------------
+# KEEP IMPORTANT PROJECT STRUCTURE
+# ---------------------------------------------------------
+!README.md
+!requirements.txt
+!LICENSE
+
+# ---------------------------------------------------------
+# KEEP SOURCE CODE
+# ---------------------------------------------------------
+!src/
+!docs/
+!tests/
+!manuscripts/
+
+# =========================================================
+# END
+# =========================================================
